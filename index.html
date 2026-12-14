@@ -24,13 +24,13 @@ button{font-family:inherit;cursor:pointer;border:0;min-height:44px;touch-action:
 #hint{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 78px);z-index:15;background:#00000066;color:#fff;border-radius:999px;padding:5px 14px;font-size:12px;font-weight:800;pointer-events:none;white-space:nowrap;max-width:96vw;overflow:hidden;text-overflow:ellipsis}
 #banner{position:fixed;left:50%;top:20%;transform:translate(-50%,-50%) scale(.6) rotate(-3deg);z-index:60;font-size:min(11vw,62px);font-weight:900;text-align:center;color:#fff;text-shadow:3px 3px 0 #ff1493,-2px -2px 0 #0077ff,0 0 34px #ffd83d;opacity:0;pointer-events:none;white-space:pre-line;line-height:1.12;transition:.18s;width:96vw}
 #banner.show{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-2deg)}
-#toast{position:fixed;left:50%;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 150px);transform:translateX(-50%);z-index:120;background:#241243f2;border:2px solid #ffd83d;color:#fff;font-weight:800;padding:10px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:.2s;max-width:92vw;text-align:center;font-size:14px}
+#toast{position:fixed;left:50%;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 262px);transform:translateX(-50%);z-index:120;background:#241243f2;border:2px solid #ffd83d;color:#fff;font-weight:800;padding:10px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:.2s;max-width:92vw;text-align:center;font-size:14px}
 #toast.show{opacity:1}
 /* スティック＆アクション */
-#stick{position:fixed;left:16px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 18px);z-index:30;width:124px;height:124px;border-radius:50%;background:#ffffff55;border:3px solid #ffffffcc;box-shadow:0 4px 14px #0004;touch-action:none}
+#stick{position:fixed;left:16px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 136px);z-index:30;width:124px;height:124px;border-radius:50%;background:#ffffff55;border:3px solid #ffffffcc;box-shadow:0 4px 14px #0004;touch-action:none}
 #stickKnob{position:absolute;left:50%;top:50%;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ffd83d 70%);border:3px solid #ff9500;transform:translate(-50%,-50%);box-shadow:0 4px 0 #0004;pointer-events:none}
 #stickLabel{position:absolute;left:0;right:0;bottom:-21px;text-align:center;font-size:11px;font-weight:900;color:#fff;text-shadow:1px 1px 2px #0009;pointer-events:none}
-#actionBtn{position:fixed;right:16px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 22px);z-index:30;width:128px;height:128px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff59d,#ffb300 68%);border:4px solid #fff;box-shadow:0 6px 0 #b45309,0 10px 22px #0005;color:#4a2400;font-weight:900;font-size:17px;line-height:1.25;padding:8px;display:none}
+#actionBtn{position:fixed;right:16px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 138px);z-index:30;width:128px;height:128px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff59d,#ffb300 68%);border:4px solid #fff;box-shadow:0 6px 0 #b45309,0 10px 22px #0005;color:#4a2400;font-weight:900;font-size:17px;line-height:1.25;padding:8px;display:none}
 #actionBtn.show{display:block;animation:pulse .8s ease-in-out infinite alternate}
 #actionBtn:active{transform:translateY(4px);box-shadow:0 2px 0 #b45309}
 #actionBtn .sub{display:block;font-size:13px;color:#00897b}
@@ -98,8 +98,8 @@ body.shake #gl{animation:screenShake .5s ease-in-out}
 #roulette{position:fixed;inset:0;height:100dvh;z-index:90;display:none;place-items:center;background:#14082ecc;overflow:hidden}
 #roulette.open{display:grid}
 #roulInner{text-align:center;width:min(96vw,480px);position:relative;padding:10px;max-height:100dvh;overflow-y:auto;-webkit-overflow-scrolling:touch}
-#roulGlow{position:absolute;left:50%;top:42%;width:130vmin;height:130vmin;transform:translate(-50%,-50%);border-radius:50%;opacity:0;pointer-events:none;transition:opacity .25s}
-#roulCanvas{width:min(76vw,40dvh,340px);height:min(76vw,40dvh,340px);position:relative;z-index:2}
+#roulGlow{position:absolute;left:50%;top:42%;width:112vmin;height:112vmin;transform:translate(-50%,-50%);border-radius:50%;opacity:0;pointer-events:none;transition:opacity .25s;z-index:0}
+#roulCanvas{width:min(76vw,40dvh,340px);height:min(76vw,40dvh,340px);position:relative;z-index:3;background:radial-gradient(circle,rgba(20,8,46,.6) 0 56%,rgba(20,8,46,.25) 68%,transparent 74%);border-radius:50%;filter:drop-shadow(0 10px 24px #000a)}
 #roulWord{font-size:min(9vw,42px);font-weight:900;color:#fff;text-shadow:3px 3px 0 #ff1493,-2px -2px 0 #0077ff;position:relative;z-index:2;min-height:52px}
 #roulInfo{position:relative;z-index:2;color:#fff;font-weight:800;line-height:1.65;font-size:16px}
 #roulInfo .rname{font-size:30px;font-weight:900}
@@ -113,16 +113,10 @@ body.shake #gl{animation:screenShake .5s ease-in-out}
 .meter>i{display:block;height:100%;background:linear-gradient(90deg,#ff9500,#ffe95c,#00e676);width:0%;transition:width .15s}
 .hpbar{height:26px;background:#30000d;border:3px solid #fff;border-radius:999px;overflow:hidden}
 .hpbar>i{display:block;height:100%;background:linear-gradient(90deg,#ff004c,#ff8a00,#ffee00);transition:width .25s}
-.voteopt{width:100%;text-align:left;background:#f3efff;border:3px solid #b39ddb;border-radius:16px;padding:12px;margin:7px 0;font-weight:900;position:relative;overflow:hidden;color:#241243}
-.voteopt .fill{position:absolute;inset:0;background:#ff5ce166;width:0%;transition:width .4s}
-.voteopt span{position:relative}
 .floaty{position:fixed;z-index:55;font-weight:900;color:#ff8f00;text-shadow:1.5px 1.5px 0 #fff,0 0 10px #ffd83d;pointer-events:none;animation:floatUp 1.15s ease-out forwards;font-size:21px}
 @keyframes floatUp{to{transform:translateY(-92px) scale(1.25) rotate(-4deg);opacity:0}}
 .confetti{position:fixed;top:-14px;z-index:95;width:10px;height:16px;pointer-events:none;animation:fall linear forwards}
 @keyframes fall{to{transform:translateY(108dvh) rotate(760deg);opacity:.15}}
-#bossHud{position:fixed;left:10px;right:10px;top:calc(env(safe-area-inset-top,0px) + 82px);z-index:40;display:none;background:#30000de8;border:3px solid #ff2e63;border-radius:18px;padding:10px 14px;box-shadow:0 0 30px #ff004c99;color:#fff}
-#bossHud.open{display:block}
-#bossLog{font-size:12px;font-weight:800;min-height:18px;color:#ffd6e0}
 .logbox{background:#241243;color:#c8f7dc;border-radius:12px;padding:9px;font-size:11px;height:110px;overflow-y:auto;white-space:pre-wrap;word-break:break-all}
 @media(min-width:760px){#hint{font-size:13px}}
 #crosshair{position:fixed;left:50%;top:50%;width:7px;height:7px;margin:-3.5px;border-radius:50%;background:#ffffffdd;border:1.5px solid #24124388;box-shadow:0 0 6px #0008;z-index:14;pointer-events:none}
@@ -136,12 +130,11 @@ body.shake #gl{animation:screenShake .5s ease-in-out}
 .iconbtn{width:40px;height:40px;font-size:19px;border-width:2.5px}
 #minimap{width:78px;height:78px;right:8px;top:calc(env(safe-area-inset-top,0px) + 72px)}
 #hint{top:calc(env(safe-area-inset-top,0px) + 156px);font-size:11px;padding:4px 10px}
-#bossHud{right:94px;top:calc(env(safe-area-inset-top,0px) + 72px);padding:8px 10px}
-#stick{width:106px;height:106px;left:12px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 30px)}
+#stick{width:106px;height:106px;left:12px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 142px)}
 #stickKnob{width:48px;height:48px}
-#actionBtn{width:110px;height:110px;right:12px;font-size:14.5px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 26px)}
+#actionBtn{width:110px;height:110px;right:12px;font-size:14.5px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 142px)}
 #actionBtn .sub{font-size:12px}
-#toast{bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 138px);font-size:13px}
+#toast{bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 254px);font-size:13px}
 .phead{padding:11px 12px 6px}.phead h2{font-size:20px}
 .pbody{padding-left:12px;padding-right:12px}
 .act,.act2,.actR,.actD{padding:9px 13px;font-size:15px}
@@ -157,8 +150,62 @@ body.shake #gl{animation:screenShake .5s ease-in-out}
 #banner{font-size:min(10vw,56px)}
 input[type=range]{width:min(180px,62vw)}
 }
-body.notstarted .hud,body.notstarted #hint,body.notstarted #stick,body.notstarted #minimap,body.notstarted #crosshair{display:none}
+body.notstarted .hud,body.notstarted #hint,body.notstarted #stick,body.notstarted #minimap,body.notstarted #crosshair,body.notstarted #bottomMenu,body.notstarted #onlineChip,body.notstarted #bossChip{display:none}
 @media(prefers-reduced-motion:reduce){.rainbow{animation:none}#actionBtn.show{animation:none}body.shake #gl{animation:none}#cutin.show{animation-duration:.01s}}
+
+/* 下メニュー：歩かなくても全部ここから開ける */
+#bottomMenu{position:fixed;left:0;right:0;bottom:0;z-index:35;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:7px 8px calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 7px);background:#241243e8;border-top:3px solid #ffb300}
+.menubtn{background:linear-gradient(180deg,#fff8e1,#ffe0b2);border:2.5px solid #ffb300;border-radius:14px;font-weight:900;color:#4a2400;font-size:14.5px;line-height:1.15;padding:6px 2px;min-height:52px;box-shadow:0 3px 0 #92400e}
+.menubtn .sub{display:block;font-size:10.5px;color:#00897b;font-weight:900;margin-top:1px}
+.menubtn:active{transform:translateY(2px);box-shadow:none}
+.menubtn.hot{background:linear-gradient(180deg,#ff5ce1,#a100f2);color:#fff;border-color:#fff}
+.menubtn.hot .sub{color:#ffe95c}
+#onlineChip{position:fixed;left:10px;top:calc(env(safe-area-inset-top,0px) + 74px);z-index:25;display:none;background:#241243f2;color:#fff;border:2.5px solid #38e1ff;border-radius:999px;padding:7px 13px;font-weight:900;font-size:13px;box-shadow:0 4px 14px #0006}
+#onlineChip.show{display:block}
+@media(max-width:560px){#onlineChip{top:calc(env(safe-area-inset-top,0px) + 118px);font-size:12px;padding:6px 10px}.menubtn{font-size:12px;min-height:50px;padding:5px 1px}}
+
+/* ボス襲来カウントダウン */
+#bossChip{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 76px);z-index:25;background:#30000df2;color:#ffd6e0;border:2.5px solid #ff2e63;border-radius:999px;padding:7px 14px;font-weight:900;font-size:13px;box-shadow:0 4px 14px #0006;white-space:nowrap;max-width:62vw;overflow:hidden;text-overflow:ellipsis}
+#bossChip.hot{background:#ff2e63;color:#fff;animation:pulse .5s ease-in-out infinite alternate}
+@media(max-width:560px){#bossChip{top:calc(env(safe-area-inset-top,0px) + 68px);font-size:12px;padding:6px 10px;max-width:54vw}}
+/* ボス専用フィールド：通常画面と一目で違う舞台 */
+#bossField{position:fixed;inset:0;height:100dvh;z-index:85;display:none;place-items:center;overflow:hidden;
+ background:radial-gradient(ellipse 90% 55% at 50% 38%,#ff2e6355 0%,transparent 60%),
+ linear-gradient(180deg,#1a0533 0%,#3d0a2e 52%,#14082e 78%,#0d0520 100%)}
+#bossField.open{display:grid}
+#bossField::before{content:"";position:absolute;left:-10%;right:-10%;bottom:-6%;height:34%;
+ background:repeating-linear-gradient(90deg,#ff2e6333 0 46px,transparent 46px 92px),
+ radial-gradient(ellipse 70% 90% at 50% 0%,#ffd83d44,transparent 70%);
+ transform:perspective(420px) rotateX(58deg);transform-origin:top;pointer-events:none}
+#bossFieldInner{position:relative;z-index:2;text-align:center;width:min(96vw,560px);max-height:100dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:10px 8px calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 14px)}
+#bossFieldTitle{font-size:min(10vw,52px);font-weight:900;color:#fff;line-height:1.1;text-shadow:3px 3px 0 #ff004c,-2px -2px 0 #7c4dff,0 0 34px #ff2e63}
+#bossStage{position:relative;margin-top:2px}
+#bossCanvas{width:min(64vw,33dvh,300px);height:min(64vw,33dvh,300px);position:relative;z-index:2;filter:drop-shadow(0 14px 28px #000c);animation:bossBob 1.6s ease-in-out infinite}
+@keyframes bossBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+#bossCanvas.hit{animation:bossHit .28s ease-in-out}
+@keyframes bossHit{0%{transform:translateX(0)}30%{transform:translateX(-13px) rotate(-3deg)}65%{transform:translateX(11px) rotate(2deg)}100%{transform:translateX(0)}}
+#bossNamePlate{color:#fff;font-weight:900;font-size:19px;text-shadow:2px 2px 0 #0009;margin-top:-8px;position:relative;z-index:3}
+.hpwrap{margin:8px auto 2px;max-width:480px;text-align:left}
+.hplabel{display:flex;justify-content:space-between;color:#fff;font-weight:900;font-size:13px;text-shadow:1px 1px 0 #0009;margin-bottom:3px}
+.hpbar.team>i{background:linear-gradient(90deg,#00e676,#38e1ff)}
+#bossTeamRow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px auto 2px;max-width:520px}
+.teamcard{background:#ffffff1f;border:3px solid #ffd83d;border-radius:16px;padding:6px 4px;color:#fff;font-weight:900;font-size:12.5px;line-height:1.3;transition:transform .16s}
+.teamcard canvas{width:100%;aspect-ratio:1;display:block}
+.teamcard.attack{transform:translateY(-16px) scale(1.07);border-color:#ff5ce1;box-shadow:0 0 22px #ff5ce1}
+.teamcard.hit{animation:bossHit .28s ease-in-out;border-color:#ff2e63}
+.teamcard.empty{border-style:dashed;border-color:#ffffff66;color:#ffffff99;display:grid;place-items:center;min-height:110px}
+#bossLog2{color:#ffd6e0;font-weight:900;min-height:24px;margin-top:8px;text-shadow:1px 1px 0 #0009}
+#bossPick{margin-top:6px}
+.pickgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;max-height:32dvh;overflow-y:auto;padding:4px;-webkit-overflow-scrolling:touch}
+.pickcard{background:#fff;border:3.5px solid transparent;border-radius:15px;padding:7px 5px;font-weight:900;font-size:12px;line-height:1.35;color:#241243;text-align:center}
+.pickcard .mini{margin:13px auto 4px}
+.pickcard.sel{border-color:#ff2e63;background:#ffe9f2;box-shadow:0 0 0 2px #fff,0 0 16px #ff2e63}
+.pickcard .selmark{display:block;color:#ff2e63;font-size:13px;min-height:17px}
+#bossBtns{margin-top:12px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#bossBtns button{font-size:19px;padding:13px 24px}
+#bossFx{position:absolute;inset:0;pointer-events:none;z-index:4;overflow:hidden}
+.dmgfloat{position:absolute;font-weight:900;text-shadow:2px 2px 0 #000c;animation:floatUp 1.05s ease-out forwards;transform:translateX(-50%)}
+@media(prefers-reduced-motion:reduce){#bossCanvas{animation:none}#bossChip.hot{animation:none}}
 </style></head><body class="notstarted">
 <div id="gl"></div>
 <div class="hud">
@@ -167,13 +214,36 @@ body.notstarted .hud,body.notstarted #hint,body.notstarted #stick,body.notstarte
   <button class="iconbtn" id="menuBtn" aria-label="メニュー">📚</button>
   <button class="iconbtn" id="soundBtn" aria-label="音の設定">🔊</button>
 </div>
-<div id="hint">👀 スティックで歩く／ドラッグで見回す／近づくとボタン！</div>
-<div id="bossHud"><div style="display:flex;justify-content:space-between;font-weight:900"><span id="bossName">ボス</span><span id="bossHpTxt"></span></div>
-<div class="hpbar"><i id="bossHp"></i></div><div class="small" style="margin-top:5px">味方HP</div><div class="hpbar" style="height:16px"><i id="teamHp" style="background:linear-gradient(90deg,#00e676,#38e1ff)"></i></div><div id="bossLog"></div></div>
+<div id="hint">👀 下のボタンでガチャや図鑑！スティックで歩く／ドラッグで見回す</div>
+<button id="bossChip" aria-label="ボス襲来カウントダウンとスタメン編成">👹 次のボスまで --</button>
+<div id="bossField"><div id="bossFieldInner">
+<div id="bossFieldTitle">👹 ボス襲来！！</div>
+<div id="bossStage"><canvas id="bossCanvas" width="720" height="720"></canvas>
+<div id="bossNamePlate"></div><div id="bossFx"></div></div>
+<div class="hpwrap"><div class="hplabel"><span id="bossHpName">ボス</span><span id="bossHpTxt2"></span></div>
+<div class="hpbar"><i id="bossHp2"></i></div></div>
+<div id="bossTeamRow"></div>
+<div class="hpwrap"><div class="hplabel"><span>味方HP（スタメン3体）</span><span id="teamHpTxt"></span></div>
+<div class="hpbar team"><i id="teamHp2"></i></div></div>
+<div id="bossLog2"></div>
+<div id="bossBtns"></div>
+<div id="bossPick"></div>
+</div></div>
 <div id="banner"></div><div id="toast"></div><div id="fxFlash"></div><div id="cutin"><div class="cmain"></div><div class="csub"></div></div>
 <div id="stick"><div id="stickKnob"></div><div id="stickLabel">うごく</div></div>
 <canvas id="minimap" width="240" height="240"></canvas><div id="crosshair"></div>
 <button id="actionBtn"></button>
+<button id="onlineChip" aria-label="オンラインの状態"></button>
+<nav id="bottomMenu" aria-label="メニュー">
+<button class="menubtn" data-menu="gacha_free">🎁 ガチャ<span class="sub">無料</span></button>
+<button class="menubtn hot" data-menu="gacha_rare">🌈 レアガチャ<span class="sub" id="rareCostSub">有料</span></button>
+<button class="menubtn" data-menu="fusion">🔥 合成<span class="sub">被りを強化</span></button>
+<button class="menubtn" data-menu="dex">📖 図鑑<span class="sub">集めたバター</span></button>
+<button class="menubtn" data-menu="sell">💰 売却<span class="sub">売って稼ぐ</span></button>
+<button class="menubtn" data-menu="paki">🧈 パキパキ<span class="sub">割って稼ぐ</span></button>
+<button class="menubtn" data-menu="online">🌐 オンライン<span class="sub" id="onlineMenuSub">4文字コード</span></button>
+<button class="menubtn" data-menu="save">💾 セーブ<span class="sub">記録する</span></button>
+</nav>
 <div class="sheet" id="sheet"><div class="panel"><div class="phead"><h2 id="sheetTitle"></h2><button class="close" id="sheetClose">✕</button></div><div class="pbody" id="sheetBody"></div></div></div>
 <div id="roulette"><div id="roulInner"><div id="roulGlow"></div>
 <div id="roulWord">🎰 ガチャ中…</div>
@@ -185,11 +255,11 @@ body.notstarted .hud,body.notstarted #hint,body.notstarted #stick,body.notstarte
 <div id="start"><div class="startcard">
   <div class="logo">🧈 バタークライシス 💥</div>
   <p style="font-weight:800;line-height:1.55;margin:8px 0">一人称で、でっかいバターたちの広〜い基地を歩き回ろう！<br>
-  <span class="small">バター295種 × 属性37種 ／ バージョン 8（完成版）／ 6人プレイ（NPC＋オンライン最大6人）<br>施設は各基地の隣に1人1つずつ／レーンとボス門は真ん中共通<br>左スティックで歩く／画面ドラッグで見回す👀</span></p>
+  <span class="small">バター295種 × 属性37種 ／ バージョン 9 ／ オンライン最大6人（4文字コード）<br>下のボタンでガチャ・図鑑・オンラインがすぐ開けるよ！<br>基地は6つ、真ん中はバターレーン／ボスは定期襲来！スタメン3体で迎え撃とう👹</span></p>
   <div id="slotList"></div>
   <button class="act" id="startBtn" style="font-size:22px;width:100%;padding:14px;margin-top:6px">▶ はじめる</button>
   <div id="titleProfile"></div>
-  <p class="small" style="margin:7px 0 0">音が出るよ🔊 ミニマップを見ながら、ガチャや合成の場所へ歩いて行ってね！</p>
+  <p class="small" style="margin:7px 0 0">音が出るよ🔊 はじめたら下のボタンからすぐガチャが引けるよ！</p>
 </div></div>
 <script>
 "use strict";
@@ -198,6 +268,12 @@ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), rnd=(a,b)=>a+Math.random()*(b-a)
 function fmt(n){n=Math.floor(n);const u=["","K","M","B","T","Qa","Qi","Sx","Sp"];let i=0;while(Math.abs(n)>=1000&&i<u.length-1){n/=1000;i++}return (i? (n>=100?n.toFixed(0):n>=10?n.toFixed(1):n.toFixed(2)) : n)+u[i]}
 const yen=n=>"¥"+fmt(n);
 function seeded(s){return function(){s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+/* 古いブラウザでもバター描画が止まらないように roundRect を補う */
+if(window.CanvasRenderingContext2D&&!CanvasRenderingContext2D.prototype.roundRect){
+ CanvasRenderingContext2D.prototype.roundRect=function(x,y,w,h,r){
+  r=Math.max(0,Math.min(r||0,w/2,h/2));
+  this.moveTo(x+r,y);this.arcTo(x+w,y,x+w,y+h,r);this.arcTo(x+w,y+h,x,y+h,r);
+  this.arcTo(x,y+h,x,y,r);this.arcTo(x,y,x+w,y,r);this.closePath();return this}}
 
 /* ===== データ =====
    既存13種の並び（index）はセーブ互換のため固定。最上位4種は末尾に追加。
@@ -335,10 +411,10 @@ function rollSpecies(mode,luck,boostRank){
  return pick(pool).id}
 function rollInd(mode,luck,boostRank){return makeInd(rollSpecies(mode,luck||1,boostRank),rollAttr(luck||1))}
 /* ===== 状態（セーブ互換：キーはバージョン1と同じ） ===== */
-const VERSION=8;
+const VERSION=9;
 let S=null,slot=0,started=false;
 function freshState(){return {money:1200,owned:[],placed:[],pedestals:6,dex:{},attrDex:{},baseLv:1,
- stats:{earned:0,bought:0,gacha:0,paki:0,bossWin:0,bossLose:0,sold:0,fusion:0,playSec:0},lastTime:Date.now(),lastDaily:"",missionsDone:{},vol:.8,muted:false,bgmVol:.45,bgmOn:true,profile:{name:"",color:"#ffd83d",icon:"🧈"}}}
+ bossTeam:[],stats:{earned:0,bought:0,gacha:0,paki:0,bossWin:0,bossLose:0,sold:0,fusion:0,playSec:0},lastTime:Date.now(),lastDaily:"",missionsDone:{},vol:.8,muted:false,bgmVol:.45,bgmOn:true,profile:{name:"",color:"#ffd83d",icon:"🧈"}}}
 function incomePerSec(){if(!S)return 0;return S.placed.reduce((a,u)=>{const o=S.owned.find(x=>x.uid===u);return a+(o?o.income:0)},0)}
 function totalPower(){if(!S)return 0;return S.placed.reduce((a,u)=>{const o=S.owned.find(x=>x.uid===u);return a+(o?o.power:0)},0)}
 function saveKey(i){return "buttercrisis_slot"+i}
@@ -520,8 +596,8 @@ function alarmSound(){for(let i=0;i<4;i++){tone(880,880,.16,"square",.1,i*.22);t
 function hitSound(big){noiseBurst(big?.35:.14,big?300:900,1,big?.35:.18,0,"lowpass");tone(big?160:320,50,big?.4:.16,"sawtooth",big?.2:.1)}
 
 /* ===== 3D：昼の世界 ===== */
-let renderer,scene,camera,laneItems=[],baseGroup,laneGroup,bossMesh=null,projectiles=[],plotObjects=[];
-let player=null,playerParts={},stations=[],stationVisuals=[],facilityColliders=[],gachaMachines={},baseParts={},laneStripes=[],clouds=[],starsGroup,hemi,sunLight,neonA,neonB,sunBall;
+let renderer,scene,camera,laneItems=[],baseGroup,laneGroup,plotObjects=[];
+let player=null,playerParts={},baseParts={},laneStripes=[],clouds=[],starsGroup,hemi,sunLight,neonA,neonB,sunBall;
 let camAz=0,camPitch=.05,eyeGround=0,bobPhase=0,minimapTimer=0;
 const raycaster=new THREE.Raycaster();
 const PLAYER_START={x:0,z:14.5};
@@ -572,6 +648,7 @@ const ATTR_TOPPING={"火":"flame","焔":"flame","溶岩":"flame","地獄":"flame
  "侍":"bell"};
 const CUTE_POOL=["ribbon","heart","star","candy","flower","cherry","bell","paw","clover","macaron","donut","cookie","note","balloon"];
 function decorFor(sp,cat,at,stars){
+ at=at||ATTRS[0];
  const R=seeded(77000+sp.id*31);
  const list=CAT_TOPPING[cat.name]||["cream"];
  let top=list[Math.floor(R()*list.length)];
@@ -981,37 +1058,19 @@ function applyBaseLevel(){if(!S||!baseParts.plat)return;const lv=S.baseLv;
  baseParts.pillars.forEach(p=>p.material=mat(lv>=5?0xffd700:lv>=3?0xffffff:0x8d6e63,.6,lv>=5?.8:0,lv>=5?0x664400:0));
  baseParts.trim.visible=lv>=4;baseParts.arch.visible=lv>=5;
  baseParts.sign.position.y=11.4+(lv-1)*.3}
-/* ===== 6人プレイ：参加者（自分／オンラインの人／NPC） =====
-   自分はいつも北中央の基地。ほかの5人は残り5基地に入り、空きはNPCが埋める。 */
+/* ===== 6人プレイ：参加者（自分／オンラインの人／空き） =====
+   自分はいつも北中央の基地。ほかの5基地はオンラインの人が入り、空きは空きのまま。 */
 let mySlot=0,isHost=false,onlineMode="offline"; /* offline | host | guest */
 let humanStates={}; /* slot -> state（オンラインの人） */
 let remotePos={}; /* slot -> {x,z,yaw,mv,t} 相手アバターの実位置（自分の画面の座標に変換済み） */
-const NPC_DEFS=[
- {name:"バター見習い",icon:"🌱",color:0xff8f00,css:"#ffb300",voteW:[52,28,12,5,3]},
- {name:"バター職人",icon:"🧈",color:0xec407a,css:"#ec407a",voteW:[46,30,15,6,3]},
- {name:"パキパキ名人",icon:"🎧",color:0x1e88e5,css:"#42a5f5",voteW:[34,32,20,9,5]},
- {name:"レーン常連",icon:"🌈",color:0x43a047,css:"#66bb6a",voteW:[26,30,24,13,7]},
- {name:"ガチャ王",icon:"👑",color:0x8e24aa,css:"#ba68c8",voteW:[16,24,30,19,11]},
- {name:"宇宙コレクター",icon:"🌌",color:0xe53935,css:"#ef5350",voteW:[8,16,28,28,20]}];
 function stateSums(placed){return {income:placed.reduce((a,o)=>a+(o.income||0),0),
  power:placed.reduce((a,o)=>a+(o.power||0),0)}}
-function makeNpcState(slot){const def=NPC_DEFS[slot];const count=[7,8,9,10,9,8][slot];
- const placed=[];
- for(let i=0;i<count;i++){let ind=rollInd(slot>=4&&i<2?"rare":"free",1+slot*.8),guard=0;
-  while(CATS[SPECIES[ind.sp].cat].rank>4+slot&&guard++<6)ind=rollInd("free",1+slot*.5);
-  placed.push(ind)}
- const sums=stateSums(placed);
- return {slot,name:def.name,icon:def.icon,placed,money:Math.round(3000*slot*rnd(.7,1.6)),
-  income:sums.income,power:sums.power,baseLv:clamp(1+Math.floor(slot/2),1,4),dex:ri(12,40)+slot*14}}
-let npcStates={};for(let i=0;i<6;i++)npcStates[i]=makeNpcState(i);
 function participantForSlot(slot){
  if(slot===mySlot){const p=myProfile();
   return {slot,kind:"me",name:p.name||"あなた",icon:p.icon,color:p.color,css:p.color}}
  if(humanStates[slot])return Object.assign({kind:"human"},humanStates[slot]);
- /* 空き基地は必ずNPC（ホスト情報がまだ来ていない場合も空白にしない） */
- let npc=npcStates[slot];
- if(!npc||!npc.placed||!npc.placed.length){npc=makeNpcState(slot);npcStates[slot]=npc}
- return Object.assign({kind:"npc"},npc)}
+ return {slot,kind:"empty",name:"空き",icon:"🏠",css:"#b0bec5",placed:[],
+  income:0,power:0,baseLv:1,dex:0}}
 function plotForSlot(slot){return ((slot-mySlot)%6+6)%6}
 /* 相手の画面の座標 → 自分の画面の座標（各自の基地が北中央にあるため、基地基準で変換する） */
 function remoteToLocal(slot,x,z,yaw){const p=PLOTS[plotForSlot(slot)];
@@ -1035,7 +1094,7 @@ function rebuildPlot(plotIdx){const po=plotObjects[plotIdx];if(!po||plotIdx===0)
  const pedCount=Math.max(6,placed.length);
  for(let i=0;i<pedCount;i++){const p=pedestalPos(i,plot.side,plot.cx,plot.cz);
   const ped=new THREE.Mesh(new THREE.CylinderGeometry(1.65,1.9,.8,22),
-   mat(new THREE.Color(part.kind==="npc"?NPC_DEFS[slot].css:(part.css||plot.css)).getHex(),.6));
+   mat(new THREE.Color(part.css||plot.css).getHex(),.6));
   ped.position.set(p.x,1.05,p.z);ped.castShadow=true;ped.receiveShadow=true;po.butterGroup.add(ped)}
  placed.forEach((ind,i)=>{const p=pedestalPos(i,plot.side,plot.cx,plot.cz);
   const cat=CATS[SPECIES[ind.sp].cat];
@@ -1046,44 +1105,52 @@ function rebuildPlot(plotIdx){const po=plotObjects[plotIdx];if(!po||plotIdx===0)
   b.rotation.y=plot.side<0?0:Math.PI;b.userData.kind="other";b.userData.ownerName=part.name;
   po.butterGroup.add(b);
   const lb=indLabel(ind);lb.position.set(p.x,1.45+b.userData.labelY,p.z);po.butterGroup.add(lb)});
- /* 看板：名前・稼ぎ・戦闘力 */
+ /* 看板：名前・稼ぎ・戦闘力（空きはシンプルに「空き基地」） */
  if(po.sign)po.group.remove(po.sign);
  const sums=stateSums(part.placed||[]);
  const income=part.income!=null?part.income:sums.income;
  const power=part.power!=null?part.power:sums.power;
- po.sign=textSign((part.icon||"🌐")+" "+part.name+"の基地",
-  placed.length?"⚔"+fmt(power)+"　"+yen(income)+"/秒　"+(part.kind==="npc"?"NPC":"🌐 オンライン")
-   :"🌐 オンライン（まだバターなし）",part.css||plot.css,10);
+ if(part.kind==="empty"){
+  po.sign=textSign("🏠 空き基地","オンラインで友達が入れるよ","#90a4ae",10)}
+ else{
+  po.sign=textSign((part.icon||"🌐")+" "+part.name+"の基地",
+   placed.length?"⚔"+fmt(power)+"　"+yen(income)+"/秒　🌐 オンライン"
+    :"🌐 オンライン（まだバターなし）",part.css||plot.css,10)}
  po.sign.position.set(0,11.4,plot.side*11.4);po.group.add(po.sign);
  po.participant=part;
- /* 住人の棒人間（色は参加者ごと） */
- const key=slot+":"+part.kind+":"+(part.css||"");
- if(po.avatarKey!==key||!po.avatar||!po.avatar.parent){po.avatarKey=key;
-  const oldPos=po.avatar?po.avatar.position.clone():null;
-  if(po.avatar)scene.remove(po.avatar);
-  const col=part.kind==="npc"?NPC_DEFS[slot].color:new THREE.Color(part.css||plot.css).getHex();
-  po.avatar=buildPlayer(col,col);
-  if(oldPos)po.avatar.position.copy(oldPos);
-  else if(remotePos[slot])po.avatar.position.set(remotePos[slot].x,0,remotePos[slot].z);
-  else po.avatar.position.set(plot.cx+rnd(-8,8),0,plot.cz-plot.side*16.5);
-  po.avatarTarget=null;po.avatarWait=rnd(.5,3);po.walkPhase=rnd(0,9);
-  scene.add(po.avatar)}}
+ /* 住人の棒人間（オンラインの人だけ。空き基地には誰もいない） */
+ if(part.kind==="empty"){
+  if(po.avatar){scene.remove(po.avatar);po.avatar=null}
+  po.avatarKey="empty";po.avatarTarget=null}
+ else{
+  const key=slot+":"+part.kind+":"+(part.css||"");
+  if(po.avatarKey!==key||!po.avatar||!po.avatar.parent){po.avatarKey=key;
+   const oldPos=po.avatar?po.avatar.position.clone():null;
+   if(po.avatar)scene.remove(po.avatar);
+   const col=new THREE.Color(part.css||plot.css).getHex();
+   po.avatar=buildPlayer(col,col);
+   if(oldPos)po.avatar.position.copy(oldPos);
+   else if(remotePos[slot])po.avatar.position.set(remotePos[slot].x,0,remotePos[slot].z);
+   else po.avatar.position.set(plot.cx+rnd(-8,8),0,plot.cz-plot.side*16.5);
+   po.avatarTarget=null;po.walkPhase=rnd(0,9);
+   scene.add(po.avatar)}}}
 function rebuildOtherBases(){for(let i=1;i<6;i++)rebuildPlot(i)}
-/* 空白基地の見回り：看板・アバター・住人が欠けていたら直す */
+/* 基地の見回り：看板・アバターが参加者とずれていたら直す */
 let ensureTimer=3;
 function ensureAllBases(dt){ensureTimer-=dt;if(ensureTimer>0)return;ensureTimer=4;
  for(let i=1;i<6;i++){const po=plotObjects[i];if(!po)continue;
   const slot=slotForPlot(i),part=participantForSlot(slot);
   if(!po.participant||po.participant.slot!==slot||po.participant.kind!==part.kind
-   ||!po.sign||!po.avatar||!po.avatar.parent
-   ||(part.kind==="npc"&&(!part.placed||!part.placed.length)))
+   ||!po.sign
+   ||(part.kind==="empty"&&po.avatar)
+   ||(part.kind==="human"&&(!po.avatar||!po.avatar.parent)))
    rebuildPlot(i)}}
 function tickAvatars(dt){for(let i=1;i<6;i++){const po=plotObjects[i];if(!po||!po.avatar)continue;
- const plot=PLOTS[i],av=po.avatar,slot=slotForPlot(i);
+ const slot=slotForPlot(i),av=po.avatar,parts=av.userData.parts;
  const rp=(po.participant&&po.participant.kind==="human")?remotePos[slot]:null;
  if(rp&&performance.now()-rp.t<3500){
-  /* 本人の実位置へ滑らかに補間（NPCのうろうろはしない） */
-  const dx=rp.x-av.position.x,dz=rp.z-av.position.z,d=Math.hypot(dx,dz),parts=av.userData.parts;
+  /* 本人の実位置へ滑らかに補間 */
+  const dx=rp.x-av.position.x,dz=rp.z-av.position.z,d=Math.hypot(dx,dz);
   if(d>28){av.position.x=rp.x;av.position.z=rp.z}
   else{const k=1-Math.exp(-dt*9);av.position.x+=dx*k;av.position.z+=dz*k}
   let dy=rp.yaw-av.rotation.y;
@@ -1096,144 +1163,9 @@ function tickAvatars(dt){for(let i=1;i<6;i++){const po=plotObjects[i];if(!po||!p
    parts.legL.rotation.x=-sw;parts.legR.rotation.x=sw}
   else{parts.armL.rotation.x*=.85;parts.armR.rotation.x*=.85;
    parts.legL.rotation.x*=.85;parts.legR.rotation.x*=.85}}
- else
- if(!po.avatarTarget){po.avatarWait-=dt;
-  const parts=av.userData.parts;
-  parts.armL.rotation.x*=.85;parts.armR.rotation.x*=.85;parts.legL.rotation.x*=.85;parts.legR.rotation.x*=.85;
-  if(po.avatarWait<=0){const r=Math.random();
-   po.avatarTarget=r<.45?{x:plot.cx+rnd(-18,18),z:plot.cz-plot.side*rnd(15,20)}
-    :r<.8?{x:plot.cx+rnd(-22,22),z:plot.side*6.8}
-    :{x:plot.cx+rnd(-3,3),z:plot.cz-plot.side*15}}}
- else{const dx=po.avatarTarget.x-av.position.x,dz=po.avatarTarget.z-av.position.z,d=Math.hypot(dx,dz);
-  if(d<.5){po.avatarTarget=null;po.avatarWait=rnd(1.5,5)}
-  else{const sp=3.4;av.position.x+=dx/d*sp*dt;av.position.z+=dz/d*sp*dt;
-   av.rotation.y=Math.atan2(dx,dz);po.walkPhase+=dt*sp*2.1;
-   const sw=Math.sin(po.walkPhase)*.7,parts=av.userData.parts;
-   parts.armL.rotation.x=sw;parts.armR.rotation.x=-sw;parts.legL.rotation.x=-sw;parts.legR.rotation.x=sw}}
+ else{parts.armL.rotation.x*=.85;parts.armR.rotation.x*=.85;
+  parts.legL.rotation.x*=.85;parts.legR.rotation.x*=.85}
  av.position.y=groundY(av.position.x,av.position.z)}}
-let npcTimer=18;
-function tickNPC(dt){for(let i=0;i<6;i++){if(i!==mySlot&&!humanStates[i]&&npcStates[i])
-  npcStates[i].money+=npcStates[i].income*dt}
- if(!started)return;npcTimer-=dt;if(npcTimer>0)return;npcTimer=rnd(22,42);
- const candidates=[0,1,2,3,4,5].filter(i=>i!==mySlot&&!humanStates[i]);
- if(!candidates.length)return;
- const slot=pick(candidates),npc=npcStates[slot]||(npcStates[slot]=makeNpcState(slot));
- const ind=rollInd(Math.random()<.3?"lane":"free",currentLuck*(1+slot*.25));
- let bought=false;
- if(npc.placed.length<10){npc.placed.push(ind);bought=true}
- else{let wi=0;npc.placed.forEach((o,i)=>{if(o.power<npc.placed[wi].power)wi=i});
-  if(ind.power>npc.placed[wi].power){npc.placed[wi]=ind;bought=true}}
- if(!bought)return;
- const sums=stateSums(npc.placed);npc.income=sums.income;npc.power=sums.power;npc.dex++;
- rebuildPlot(plotForSlot(slot));
- const plot=PLOTS[plotForSlot(slot)];
- if(distTo(plot.cx,plot.cz)<70||Math.random()<.35)
-  toast("🧈 "+npc.icon+npc.name+"が"+SPECIES[ind.sp].name+"を買った！")}
-function makeGachaMachine(mode,x,z,scale,own){const g=new THREE.Group();const rare=mode==="rare";
- const bodyCol=rare?0xa100f2:0x1976d2;
- const body=box(4.6,3.4,3.6,bodyCol,0,1.7,0,.4);g.add(body);
- const trim=box(4.9,.5,3.9,0xffd83d,0,3.55,0,.3);trim.material=mat(0xffd83d,.3,.6,0x665500);g.add(trim);
- const dome=new THREE.Mesh(new THREE.SphereGeometry(2.35,28,20),
-  new THREE.MeshPhysicalMaterial({color:0xcfefff,transparent:true,opacity:.34,roughness:.08,metalness:0}));
- dome.position.y=5.6;g.add(dome);
- const ballCols=[0xff5ce1,0x38e1ff,0xffe95c,0x7cfc9a,0xff7b00,0xc084fc,0xff5252];
- for(let i=0;i<(own?34:16);i++){const r=rnd(.34,.52);const b=new THREE.Mesh(new THREE.SphereGeometry(r,14,10),mat(pick(ballCols),.35));
-  const a=rnd(0,Math.PI*2),rr=rnd(0,1.55);
-  b.position.set(Math.cos(a)*rr,4.35+rnd(0,1.7)*(1-rr/2.4),Math.sin(a)*rr);b.castShadow=true;g.add(b)}
- const capTop=new THREE.Mesh(new THREE.CylinderGeometry(.7,.9,.7,14),mat(0xffd83d,.3,.6,0x665500));
- capTop.position.y=8.05;g.add(capTop);
- const outlet=box(1.7,1.25,.35,0x241243,0,1.15,1.9,.4);g.add(outlet);
- /* 背面パネル（後ろから見ても可愛く） */
- const backPanel=box(3.7,2.3,.18,rare?0xff5ce1:0x4fc3f7,0,1.95,-1.86,.45);g.add(backPanel);
- const backDisc=new THREE.Mesh(new THREE.CylinderGeometry(.72,.72,.16,24),mat(0xffd83d,.3,.6,0x665500));
- backDisc.rotation.x=Math.PI/2;backDisc.position.set(0,2.15,-1.98);g.add(backDisc);
- const backStar=new THREE.Mesh(new THREE.OctahedronGeometry(.4),dmat(0xffffff,0x888888));
- backStar.position.set(0,2.15,-2.12);backStar.scale.z=.45;g.add(backStar);
- const sign=textSign(rare?"🌈 レアガチャ":"🎁 無料ガチャ",rare?"いいのが出やすい！":"回すのは無料！",rare?"#ff4fd8":"#29b6f6",6.0);
- sign.position.set(0,8.95,0);g.add(sign);
- /* でかいレバー */
- const leverPivot=new THREE.Group();leverPivot.position.set(2.75,1.15,1.35);
- const hub=new THREE.Mesh(new THREE.CylinderGeometry(.55,.55,.5,16),mat(0xffd83d,.3,.7,0x665500));
- hub.rotation.z=Math.PI/2;leverPivot.add(hub);
- const arm=new THREE.Mesh(new THREE.CylinderGeometry(.17,.17,3.5,12),mat(0xe0e0e0,.25,.9));
- arm.position.y=1.75;arm.castShadow=true;leverPivot.add(arm);
- const knob=new THREE.Mesh(new THREE.SphereGeometry(.62,20,16),mat(0xff1744,.28,.2,0x660011));
- knob.position.y=3.65;knob.castShadow=true;leverPivot.add(knob);
- g.add(leverPivot);
- g.scale.setScalar(scale||.72);g.position.set(x,0,z);
- if(own){g.userData.stationId="gacha_"+mode;
-  gachaMachines[mode]={group:g,leverPivot,x,z,faceX:-1,faceZ:0}}
- return g}
-function makeStationVisual(id,x,z){const g=new THREE.Group();let sign;
- if(id==="fusion"){g.add(box(4.2,2.2,2.6,0x6a1b9a,0,1.1,0,.45));
-  [-1.25,1.25].forEach(dx=>{const dome=new THREE.Mesh(new THREE.SphereGeometry(1.05,20,14),
-   new THREE.MeshPhysicalMaterial({color:0xffe0f2,transparent:true,opacity:.4,roughness:.1}));
-   dome.position.set(dx,3.0,0);g.add(dome);
-   const mini=box(1.15,.7,.8,0xffe082,dx,2.55,0,.4);g.add(mini)});
-  const funnel=new THREE.Mesh(new THREE.ConeGeometry(.85,1.1,16),mat(0xffb300,.35,.6,0x664400));
-  funnel.rotation.x=Math.PI;funnel.position.y=4.35;g.add(funnel);
-  sign=textSign("🔥 合成マシン","被りを合成して強化！","#ab47bc",4.5);sign.position.y=5.7}
- else if(id==="dex"){g.add(box(5.2,4.4,.7,0x795548,0,2.2,-.5,.85));
-  const cols=[0xef5350,0x42a5f5,0x66bb6a,0xffca28,0xab47bc,0x26a69a,0xff7043];
-  for(let r=0;r<3;r++)for(let i=0;i<9;i++)g.add(box(.42,1.05,.55,cols[(i+r*3)%7],-2.05+i*.51,1.05+r*1.35,-.05,.6));
-  sign=textSign("📖 図鑑","集めたバターが見れる","#8d6e63",4.4);sign.position.y=5.3}
- else if(id==="sell"){g.add(box(4.6,1.7,2.2,0x00897b,0,.85,0,.5));
-  g.add(box(5.0,.35,2.6,0xffd83d,0,1.85,0,.35));
-  for(let i=0;i<7;i++){const coin=new THREE.Mesh(new THREE.CylinderGeometry(.42,.42,.13,18),mat(0xffd700,.25,.85,0x665500));
-   coin.position.set(-1.5+(i%3)*.95,2.15+Math.floor(i/3)*.16,.2);coin.castShadow=true;g.add(coin)}
-  const pole=new THREE.Mesh(new THREE.CylinderGeometry(.12,.12,3.4,8),mat(0x795548,.8));pole.position.set(2.1,1.7,-.6);g.add(pole);
-  sign=textSign("💰 売却カウンター","バターを売ってお金に","#00897b",4.6);sign.position.y=4.7}
- else if(id==="boss"){
-  [-2.3,2.3].forEach(dx=>{g.add(box(.75,5.6,.75,0xc62828,dx,2.8,0,.6))});
-  g.add(box(6.4,.8,.9,0xc62828,0,5.9,0,.6));g.add(box(5.2,.6,.8,0x8e0000,0,4.7,0,.6));
-  const orb=new THREE.Mesh(new THREE.SphereGeometry(.62,18,14),mat(0xff1744,.3,.2,0x880022));
-  orb.position.y=6.9;g.add(orb);
-  sign=textSign("👹 ボス戦","投票でボスが決まる！","#e53935",4.5);sign.position.y=7.9}
- else if(id==="save"){g.add(box(1.9,2.3,1.3,0x3949ab,0,1.45,0,.5));
-  const slotM=box(1.4,.28,.2,0x111111,0,2.15,.72,.4);g.add(slotM);
-  g.add(box(.5,1.5,.5,0x5d4037,0,.4,0,.85));
-  const flag=box(.12,1.5,.12,0xe0e0e0,1.05,2.7,0,.4);g.add(flag);
-  g.add(box(.95,.55,.06,0xff5252,1.55,3.25,0,.5));
-  sign=textSign("💾 セーブ","ここで記録できる","#3949ab",4.2);sign.position.y=4.6}
- else if(id==="online"){const ring=new THREE.Mesh(new THREE.TorusGeometry(2.15,.34,14,36),mat(0x00bcd4,.3,.5,0x005662));
-  ring.position.y=2.7;g.add(ring);g.userData.portal=ring;
-  const inner=new THREE.Mesh(new THREE.CircleGeometry(1.95,32),
-   new THREE.MeshBasicMaterial({color:0x80deea,transparent:true,opacity:.35,side:THREE.DoubleSide}));
-  inner.position.y=2.7;g.add(inner);
-  g.add(box(3.6,.6,1.6,0x546e7a,0,.3,0,.7));
-  sign=textSign("🌐 オンライン","4文字コードで見せ合い","#00acc1",4.6);sign.position.y=5.5}
- else if(id==="expand"){g.add(box(.4,3.4,.4,0x795548,0,1.7,0,.85));
-  g.add(box(3.6,1.5,.3,0xffecb3,0,3.6,0,.7));
-  const hammer=box(.28,1.7,.28,0x8d6e63,1.55,2.5,.4,.8);hammer.rotation.z=.6;g.add(hammer);
-  g.add(box(1.0,.55,.55,0x90a4ae,1.95,3.25,.4,.4));
-  sign=textSign("🔨 台座を増やす","基地をもっと大きく","#ffb300",4.4);sign.position.y=5.2}
- else if(id==="paki"){const pad=new THREE.Mesh(new THREE.CylinderGeometry(2.5,2.7,.45,26),mat(0xffca28,.5,0,0x664400));
-  pad.position.y=.22;pad.receiveShadow=true;g.add(pad);
-  const demo=box(2.2,1.25,1.4,0xffe082,0,1.15,0,.4);g.add(demo);
-  sign=textSign("🧈 パキパキ台","割って稼ごう！","#ffb300",4.5);sign.position.y=3.9}
- if(sign)g.add(sign);
- g.position.set(x,0,z);
- return g}
-/* 施設は全員共通ではなく、1人1つずつ各基地の両隣に小さく置く。
-   レーンとボス門だけ全員共通で真ん中。 */
-const FACILITY_EAST=["gacha_free","gacha_rare","fusion","dex","sell","paki"];
-const FACILITY_WEST=["expand","online","save"];
-const FACILITY_LABELS={gacha_free:"🎁 無料ガチャを引く！",gacha_rare:"🌈 レアガチャを引く！",
- fusion:"🔥 合成マシンを使う",dex:"📖 図鑑を見る",expand:"🔨 台座を増やす",
- sell:"💰 バターを売る",save:"💾 セーブする",online:"🌐 オンライン",paki:"🧈 パキパキする！"};
-function facilityPos(plot,id){
- const east=FACILITY_EAST.includes(id);
- const list=east?FACILITY_EAST:FACILITY_WEST;
- const i=list.indexOf(id);
- return {x:plot.cx+(east?30.5:-30.5),
-  z:plot.cz-plot.side*11+plot.side*i*4.6,east}}
-const BOSS_GATE={id:"boss",x:16,z:17,r:7.5,label:"👹 ボス戦へ！（全員共通）"};
-function ownStationDefs(){
- const defs=[...FACILITY_EAST,...FACILITY_WEST].map(id=>{
-  const pos=facilityPos(PLOTS[0],id);
-  return {id,x:pos.x,z:pos.z,r:id.startsWith("gacha_")?7:6.2,label:FACILITY_LABELS[id]}});
- defs.push(Object.assign({},BOSS_GATE));
- return defs}
 function buildScene(){renderer=new THREE.WebGLRenderer({antialias:true});
  renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));
  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFShadowMap;
@@ -1270,36 +1202,13 @@ function buildScene(){renderer=new THREE.WebGLRenderer({antialias:true});
  flat(9,64,0xf2d492,0,-6);                 /* 中央大通り */
  flat(224,8,0xf2d492,0,-24);               /* 北の遊歩道（3基地の前） */
  flat(224,8,0xf2d492,0,24);                /* 南の遊歩道（3基地の前） */
- flat(64,7,0xf7e3ae,0,17);                 /* 真ん中の広場通り（ボス門） */
  [-82,0,82].forEach(x=>flat(9,88,0xeed9a4,x,0)); /* 各基地への大通り（レーンを橋で越える） */
- PLOTS.forEach(pl=>{[-29.5,29.5].forEach(dx=>flat(11,32,0xeed9a4,pl.cx+dx,pl.cz))}); /* 各基地の隣の施設通り（正面に立つ場所つき） */
  [-82,0,82].forEach(bx=>{const bridge=box(9.5,.28,6.6,0xb08968,bx,.72,0,.85);bridge.castShadow=false;scene.add(bridge);
   [-4.6,4.6].forEach(dx=>scene.add(box(.28,.55,6.6,0x8d6e63,bx+dx,1.15,0,.8)))});
- [[0,17,10.5],[16,17,8.5],[-44,17,8.5]].forEach(([x,z,r])=>{
-  const disc=new THREE.Mesh(new THREE.CylinderGeometry(r,r,.13,36),mat(0xf7e3ae,.95));
-  disc.position.set(x,.05,z);disc.receiveShadow=true;scene.add(disc)});
- /* 広場の模様と大通りの縁取り（足元の単調さ防止） */
- [[0,17,8.6,0xff8f00],[0,17,5.8,0xec407a],[16,17,6.8,0xe53935]].forEach(([x,z,r,col])=>{
-  const ring=new THREE.Mesh(new THREE.TorusGeometry(r,.14,8,48),mat(col,.7));
-  ring.rotation.x=Math.PI/2;ring.position.set(x,.14,z);scene.add(ring)});
- [-4.3,4.3].forEach(x=>flat(.35,58,0xffffff,x,-6,.11));
- [-20.3,-27.7,20.3,27.7].forEach(z=>flat(222,.35,0xffffff,0,z,.11));
  /* 6基地の敷地は後で構造物として建てる */
- /* 各基地の隣の小さな施設の色つき台座（6基地ぶん）＋真ん中のボス門 */
- const padCols={gacha_free:0xb3e5fc,gacha_rare:0xf3c6ff,fusion:0xe1bee7,dex:0xd7ccc8,expand:0xffe0b2,
-  sell:0xb2dfdb,boss:0xffcdd2,save:0xc5cae9,online:0xb2ebf2,paki:0xfff9c4};
- PLOTS.forEach(plot=>{[...FACILITY_EAST,...FACILITY_WEST].forEach(id=>{
-  const pos=facilityPos(plot,id);
-  const pad=new THREE.Mesh(new THREE.CylinderGeometry(3.1,3.1,.13,24),mat(padCols[id]||0xf7e3ae,.95));
-  pad.position.set(pos.x,.06,pos.z);pad.receiveShadow=true;scene.add(pad)})});
- {const pad=new THREE.Mesh(new THREE.CylinderGeometry(6.6,6.6,.13,30),mat(padCols.boss,.95));
-  pad.position.set(BOSS_GATE.x,.06,BOSS_GATE.z);pad.receiveShadow=true;scene.add(pad)}
  const inPlot=(x,z,pad)=>PLOTS.some(pl=>Math.abs(x-pl.cx)<24+(pad||0)&&Math.abs(z-pl.cz)<13+(pad||0));
  const onPath=(x,z)=>Math.abs(z)<7||Math.abs(z+24)<7||Math.abs(z-24)<7
-  ||(Math.abs(z-17)<6&&Math.abs(x)<34)
-  ||[-82,0,82].some(px=>Math.abs(x-px)<7)||inPlot(x,z,2)
-  ||PLOTS.some(pl=>[-30.5,30.5].some(dx=>Math.abs(x-(pl.cx+dx))<6.5&&Math.abs(z-pl.cz)<17))
-  ||Math.hypot(x,z-17)<11||Math.hypot(x-16,z-17)<9||Math.hypot(x+44,z-17)<9.5;
+  ||[-82,0,82].some(px=>Math.abs(x-px)<7)||inPlot(x,z,2);
  for(let i=0;i<380;i++){const fx=rnd(-112,112),fz=rnd(-60,60);if(onPath(fx,fz))continue;
   const f=new THREE.Mesh(new THREE.SphereGeometry(.15,8,6),
    mat(pick([0xff8fab,0xffe95c,0xffffff,0xc084fc]),.7));
@@ -1307,8 +1216,6 @@ function buildScene(){renderer=new THREE.WebGLRenderer({antialias:true});
  let placedTrees=0,tries=0;
  while(placedTrees<86&&tries<1400){tries++;const tx=rnd(-112,112),tz=rnd(-60,60);
   if(onPath(tx,tz))continue;
-  if(Math.hypot(tx-16,tz-17)<10)continue;
-  if(Math.hypot(tx+44,tz-17)<10||Math.hypot(tx+44,tz-38)<10||Math.hypot(tx-44,tz-37)<11)continue;
   scene.add(makeTree(tx,tz,rnd(1.1,1.7)));placedTrees++}
  [[-20,6,1.3],[20,4,1.2],[-21,-13,1.35],[21,-12,1.25],[-30,10,1.5],[30,10,1.45],
   [-58,-14,1.9],[58,-14,1.9],[-58,12,1.8],[58,12,1.8],[-110,-14,1.9],[110,14,1.9]].forEach(([x,z,sc])=>scene.add(makeTree(x,z,sc)));
@@ -1324,15 +1231,6 @@ function buildScene(){renderer=new THREE.WebGLRenderer({antialias:true});
  for(let z=-60;z<=60;z+=8){[-116.5,116.5].forEach(x=>{
   const b=new THREE.Mesh(new THREE.SphereGeometry(1.05,10,8),mat(z%16?0x388e3c:0x43a047,.9));
   b.position.set(x,1.95,z);scene.add(b)})}
- /* 街灯（夜イベントで映える） */
- const lamp=(x,z)=>{const pole=new THREE.Mesh(new THREE.CylinderGeometry(.11,.14,3.8,8),mat(0x546e7a,.6,.5));
-  pole.position.set(x,1.9,z);pole.castShadow=true;scene.add(pole);
-  const bulb=new THREE.Mesh(new THREE.SphereGeometry(.34,14,10),mat(0xfff3b0,.35,0,0xaa7700));
-  bulb.position.set(x,4.0,z);scene.add(bulb);
-  const cap=new THREE.Mesh(new THREE.ConeGeometry(.55,.45,10),mat(0xff8f00,.55));
-  cap.position.set(x,4.45,z);scene.add(cap)};
- for(let x=-104;x<=104;x+=16){lamp(x,28.4);lamp(x,-19.6)}
- [-22,-12,-2].forEach(z=>{lamp(-7.2,z);lamp(7.2,z+3)});
  /* 長いバターレーン（バター同士が重ならない間隔で流れる） */
  const lane=box(232,.65,5.6,0x37474f,0,.32,0,.45);scene.add(lane);
  laneStripes=[];for(let i=0;i<92;i++){const stripe=box(1.1,.7,5.0,i%2?0xffd83d:0xff7043,-113.75+i*2.5,.34,0,.45);
@@ -1347,7 +1245,7 @@ function buildScene(){renderer=new THREE.WebGLRenderer({antialias:true});
  laneSign.position.set(-100,9.8,0);scene.add(laneSign);
  const laneSign2=textSign("🧈 バターレーン","買いたいバターに近づいてね","#ffb300",7.5);
  laneSign2.position.set(100,9.8,0);scene.add(laneSign2);
- /* 6人分の基地（北3・南3）。オフラインはNPC、オンラインは人が入る */
+ /* 6人分の基地（北3・南3）。空きは空きのまま、オンラインで人が入る */
  plotObjects=PLOTS.map((plot,i)=>{const built=buildBaseStructure(plot,i===0);
   scene.add(built.group);
   const butterGroup=new THREE.Group();scene.add(butterGroup);
@@ -1356,58 +1254,12 @@ function buildScene(){renderer=new THREE.WebGLRenderer({antialias:true});
  baseGroup=new THREE.Group();laneGroup=new THREE.Group();
  scene.add(baseGroup,laneGroup);
  rebuildOtherBases();
- /* 施設は1人1つずつ各基地の隣に小さく。レーンとボス門だけ真ん中共通 */
- stations=ownStationDefs();stationVisuals=[];facilityColliders=[];
- PLOTS.forEach((plot,plotIdx)=>{
-  [...FACILITY_EAST,...FACILITY_WEST].forEach(id=>{
-   const pos=facilityPos(plot,id),own=plotIdx===0;
-   let v;
-   if(id.startsWith("gacha_"))v=makeGachaMachine(id.slice(6),pos.x,pos.z,own?.72:.54,own);
-   else{v=makeStationVisual(id,pos.x,pos.z);v.scale.setScalar(own?.62:.5)}
-   v.rotation.y=pos.east?-Math.PI/2:Math.PI/2; /* 基地の方を向く */
-   if(own)v.userData.stationId=id;
-   v.userData.facilityId=id;v.userData.facilityPlot=plotIdx;
-   if(!own)v.traverse(o=>{if(o.isMesh)o.castShadow=false});
-   scene.add(v);stationVisuals.push(v);
-   facilityColliders.push({x:pos.x,z:pos.z,r:id.startsWith("gacha_")?2.5:2.1})})});
- {const bossGate=makeStationVisual("boss",BOSS_GATE.x,BOSS_GATE.z);
-  bossGate.scale.setScalar(1.5);bossGate.rotation.y=-Math.PI/2; /* 正面は広場（西）向き */bossGate.userData.stationId="boss";
-  bossGate.userData.facilityId="boss";bossGate.userData.facilityPlot=-1;
-  scene.add(bossGate);stationVisuals.push(bossGate);
-  facilityColliders.push({x:BOSS_GATE.x,z:BOSS_GATE.z,r:3.6});
-  const bossSign=textSign("👹 ボス門","全員共通・真ん中だよ！","#e53935",6.4);
-  bossSign.position.set(BOSS_GATE.x,12.6,BOSS_GATE.z);scene.add(bossSign)}
- /* 西の広場：バター像・池・ベンチ */
- const statueBase=new THREE.Mesh(new THREE.CylinderGeometry(3.4,3.9,1.1,24),mat(0xbcaaa4,.8));
- statueBase.position.set(-44,.55,17);statueBase.castShadow=true;scene.add(statueBase);
- const statue=makeButter(makeInd(SPECIES.find(sp=>sp.cat===3).id,20,1.6),4.3);
- statue.position.set(-44,1.1,17);scene.add(statue);
- const statueSign=textSign("🧈 バター像","広場のシンボルだよ","#ffb300",6);
- statueSign.position.set(-44,9.8,17);scene.add(statueSign);
- const pond=new THREE.Mesh(new THREE.CircleGeometry(6.5,30),mat(0x4fc3f7,.25,.1));
- pond.rotation.x=-Math.PI/2;pond.position.set(-44,.07,38);scene.add(pond);
- const pondRim=new THREE.Mesh(new THREE.TorusGeometry(6.5,.3,8,36),mat(0xe8c87e,.9));
- pondRim.rotation.x=Math.PI/2;pondRim.position.set(-44,.1,38);scene.add(pondRim);
- [[-38.5,33.5,.6],[-49.5,42.5,-.5]].forEach(([x,z,ry])=>{
-  const bench=box(2.8,.18,.75,0x8d6e63,x,.55,z,.85);bench.rotation.y=ry;scene.add(bench);
-  const legs=box(2.4,.5,.55,0x6d4c41,x,.25,z,.85);legs.rotation.y=ry;scene.add(legs)});
- /* 東南：お花畑 */
- const flowerDisc=new THREE.Mesh(new THREE.CylinderGeometry(9.5,9.5,.12,32),mat(0xf8bbd0,.95));
- flowerDisc.position.set(44,.05,37);flowerDisc.receiveShadow=true;scene.add(flowerDisc);
- for(let i=0;i<80;i++){const a=rnd(0,Math.PI*2),rr=rnd(0,8.6);
-  const f=new THREE.Mesh(new THREE.SphereGeometry(rnd(.15,.26),8,6),
-   mat(pick([0xff5c8a,0xffe95c,0xffffff,0xc084fc,0xff8fab]),.7));
-  f.position.set(44+Math.cos(a)*rr,.2,37+Math.sin(a)*rr);scene.add(f)}
- const flowerSign=textSign("🌸 お花畑","のんびり休憩できるよ","#ec407a",6);
- flowerSign.position.set(44,5.4,37);scene.add(flowerSign);
  /* 道案内の看板（迷子防止） */
  const signpost=(x,z,title,sub,w)=>{const pole=new THREE.Mesh(new THREE.CylinderGeometry(.14,.17,4.8,8),mat(0x795548,.85));
   pole.position.set(x,2.4,z);pole.castShadow=true;scene.add(pole);
   const sg=textSign(title,sub,"#ffb300",w||8);sg.position.set(x,5.7,z);scene.add(sg)};
- signpost(-8.5,10.5,"🏠 6つの基地は南北に3つずつ","施設は各基地の隣に1人1つずつ",7.5);
- signpost(24.5,10.5,"👹 ボス門は真ん中","レーンも全員共通だよ",6.5);
- signpost(21,-19,"🎁🌈 あなたの施設は基地の東隣","ガチャ・合成・図鑑・売却・パキパキ台",7);
- signpost(-21,-19,"🔨🌐 台座・オンライン・セーブ","あなたの基地の西隣だよ",7);
+ signpost(-8.5,10.5,"🏠 基地は南北に3つずつ","真ん中はバターレーンだよ",7.5);
+ signpost(8.5,10.5,"🎁 ガチャは下のボタン","歩かなくても引けるよ！",7);
  /* 一人称なので自分の体は表示しない */
  player=buildPlayer();player.visible=false;scene.add(player);
  resize();addEventListener("resize",resize);
@@ -1528,7 +1380,10 @@ function floatText(txt,x,y,color,size){const d=document.createElement("div");d.c
 function coinFly(n){for(let i=0;i<Math.min(n||7,12);i++)setTimeout(()=>floatText("🪙",rnd(8,88),rnd(55,80),null,26),i*55)}
 function expandCost(){if(!S)return 0;return Math.round(3200*Math.pow(2.2,S.pedestals-6))}
 function updateHud(){if(!S)return;$("money").textContent=yen(S.money);
- $("income").textContent="+"+yen(incomePerSec())+"/秒 ⚔"+fmt(totalPower())+" 台座"+S.placed.length+"/"+S.pedestals}
+ $("income").textContent="+"+yen(incomePerSec())+"/秒 ⚔"+fmt(totalPower())+" 台座"+S.placed.length+"/"+S.pedestals;
+ const rc=$("rareCostSub");if(rc)rc.textContent=yen(rareGachaCost());
+ if(typeof updateOnlineChip==="function")updateOnlineChip();
+ if(typeof updateBossChip==="function")updateBossChip()}
 function openSheet(title,html){$("sheetTitle").textContent=title;$("sheetBody").innerHTML=html;$("sheet").classList.add("open")}
 function closeSheet(){$("sheet").classList.remove("open")}
 bindTap($("sheetClose"),()=>{closeSheet();tone(600,900,.08,"triangle",.08)});
@@ -1583,8 +1438,6 @@ let currentInteract=null;
 function distTo(x,z){return Math.hypot(playerPos.x-x,playerPos.z-z)}
 function findInteract(){if(!started||!S)return null;let best=null,bestD=1e9;
  const consider=(obj,d)=>{if(d<bestD){bestD=d;best=obj}};
- stations.forEach(st=>{const d=distTo(st.x,st.z);if(d<st.r)consider({type:"station",st,label:st.label,
-   sub:st.id==="gacha_rare"?yen(rareGachaCost()):st.id==="expand"?(S.pedestals>=24?"MAX":yen(expandCost())):""},Math.max(.1,d-1.6))});
  laneItems.forEach(b=>{const d=distTo(b.position.x,0);
   if(d<5.6)consider({type:"lane",mesh:b,label:"🛒 買う！ "+SPECIES[b.userData.ind.sp].name,
    sub:yen(b.userData.lanePrice)+" ／ "+yen(b.userData.ind.income)+"/秒"},d)});
@@ -1603,15 +1456,14 @@ function refreshActionBtn(){currentInteract=findInteract();const btn=$("actionBt
 bindTap($("actionBtn"),()=>{audio();if(currentInteract)doInteract(currentInteract)});
 function doInteract(it){
  if(it.type==="lane")confirmLaneBuy(it.mesh);
- else if(it.type==="own")squeezeOwn(it.mesh);
- else if(it.type==="station")activateStation(it.st.id)}
-function activateStation(id){audio();
+ else if(it.type==="own")squeezeOwn(it.mesh)}
+/* 下メニューのボタンから直接開く（歩いて行く施設は廃止） */
+function activateStation(id){audio();closeSheet();
  if(id==="gacha_free")pullGacha("free");
  else if(id==="gacha_rare")pullGacha("rare");
  else if(id==="fusion")openMenu("owned");
  else if(id==="dex")openMenu("dex");
  else if(id==="sell")openMenu("owned");
- else if(id==="boss")openBossVote();
  else if(id==="save")openSave();
  else if(id==="online")openOnline();
  else if(id==="paki")openPaki();
@@ -1621,7 +1473,6 @@ function activateStation(id){audio();
   banner("台座が増えた！\n"+S.pedestals+"個",1600);saveGame(true);updateHud()}}
 /* ===== メインループ ===== */
 let lastT=performance.now(),spawnTimer=0,incomeFloatTimer=0,saveTimer=0;
-const STATION_ICONS={gacha_free:"🎁",gacha_rare:"🌈",fusion:"🔥",dex:"📖",expand:"🔨",sell:"💰",boss:"👹",save:"💾",online:"🌐",paki:"🧈"};
 function faceTowards(x,z,y){const dx=x-playerPos.x,dz=z-playerPos.z;camAz=Math.atan2(-dx,-dz);
  if(y!=null)camPitch=clamp(Math.atan2(y-1.7,Math.hypot(dx,dz)),-.9,1.1)}
 function drawMinimap(){const cv=$("minimap");if(!cv||!started)return;const x=cv.getContext("2d"),W=cv.width,H=cv.height;
@@ -1630,20 +1481,17 @@ function drawMinimap(){const cv=$("minimap");if(!cv||!started)return;const x=cv.
  x.strokeStyle="rgba(242,212,146,.95)";x.lineWidth=W*.04;x.lineCap="round";
  const path=(x1,z1,x2,z2)=>{x.beginPath();x.moveTo(mx(x1),mz(z1));x.lineTo(mx(x2),mz(z2));x.stroke()};
  [-82,0,82].forEach(px=>path(px,-32,px,32));
- path(-110,-24,110,-24);path(-110,24,110,24);path(-30,17,30,17);
+ path(-110,-24,110,-24);path(-110,24,110,24);
  x.fillStyle="#37474f";x.fillRect(mx(-116),mz(-3),mx(116)-mx(-116),mz(3)-mz(-3));
  x.fillStyle="#ffd83d";for(let lx=-112;lx<116;lx+=10)x.fillRect(mx(lx),mz(-.7),mx(lx+5)-mx(lx),mz(.7)-mz(-.7));
  /* 6つの基地（自分は白枠＋⭐、ほかは参加者の色） */
  PLOTS.forEach((pl,i)=>{const slot=slotForPlot(i),part=participantForSlot(slot);
-  x.fillStyle=i===0?myProfile().color:(part.css||NPC_DEFS[slot].css||pl.css);
+  x.fillStyle=i===0?myProfile().color:(part.css||pl.css);
   x.fillRect(mx(pl.cx-24),mz(pl.cz-13),mx(pl.cx+24)-mx(pl.cx-24),mz(pl.cz+13)-mz(pl.cz-13));
   x.strokeStyle="#fff";x.lineWidth=i===0?4:2;
   x.strokeRect(mx(pl.cx-24),mz(pl.cz-13),mx(pl.cx+24)-mx(pl.cx-24),mz(pl.cz+13)-mz(pl.cz-13));
   x.font=(W*.085)+"px sans-serif";x.textAlign="center";x.textBaseline="middle";
-  x.fillText(part.icon||"🌐",mx(pl.cx),mz(pl.cz))});
- x.font=(W*.09)+"px sans-serif";x.textAlign="center";x.textBaseline="middle";
- x.font=(W*.075)+"px sans-serif";
- stations.forEach(st=>x.fillText(STATION_ICONS[st.id]||"📍",mx(st.x),mz(st.z)));
+  x.fillText(i===0?part.icon:part.kind==="empty"?"空":part.icon,mx(pl.cx),mz(pl.cz))});
  const px=mx(playerPos.x),py=mz(playerPos.z),fx=-Math.sin(camAz),fz=-Math.cos(camAz);
  x.fillStyle="#fff";x.strokeStyle="#241243";x.lineWidth=3;
  x.beginPath();x.moveTo(px+fx*W*.075,py+fz*W*.075);
@@ -1675,9 +1523,9 @@ function movePlayer(dt){
   const tx=pendingInteract&&pendingInteract.type==="lane"?pendingInteract.mesh.position.x:walkTarget.x;
   const tz=pendingInteract&&pendingInteract.type==="lane"?0:walkTarget.z;
   const dx=tx-playerPos.x,dz=tz-playerPos.z,d=Math.hypot(dx,dz);
-  const stopD=pendingInteract?(pendingInteract.type==="station"?pendingInteract.st.r*.72:4.4):.35;
+  const stopD=pendingInteract?4.4:.35;
   if(d<stopD){const p=pendingInteract;walkTarget=null;pendingInteract=null;
-   if(p)doInteract(p.type==="station"?{type:"station",st:p.st}:p)}
+   if(p)doInteract(p)}
   else{mx=dx/d;mz=dz/d}}
  const len=Math.hypot(mx,mz);moving=len>.05;
  if(moving){mx/=len;mz/=len;const speed=(keysDown.has("shift")?14.5:10.2)*speedMag;
@@ -1689,8 +1537,6 @@ function movePlayer(dt){
  playerPos.x=clamp(playerPos.x,-113.5,113.5);playerPos.z=clamp(playerPos.z,-60.5,60.5);
  const push=(cx,cz,rr)=>{const dx=playerPos.x-cx,dz=playerPos.z-cz,d=Math.hypot(dx,dz);
   if(d<rr&&d>.001){playerPos.x=cx+dx/d*rr;playerPos.z=cz+dz/d*rr}};
- facilityColliders.forEach(c=>push(c.x,c.z,c.r));
- push(-44,17,3.9); /* バター像 */
  PLOTS.forEach(pl=>{if(Math.abs(playerPos.x-pl.cx)<27&&Math.abs(playerPos.z-pl.cz)<17)
    for(let i=0;i<24;i++){const p=pedestalPos(i,pl.side,pl.cx,pl.cz);push(p.x,p.z,2.05)}})
  if(player){const gy=groundY(playerPos.x,playerPos.z);
@@ -1745,19 +1591,12 @@ function loop(now){requestAnimationFrame(loop);try{
   if(b.position.x>112){laneGroup.remove(b);laneItems.splice(i,1)}}
  if(baseGroup)baseGroup.children.forEach(c=>animateButter(c,t,dt,1.45));
  plotObjects.forEach(po=>{if(po.butterGroup)po.butterGroup.children.forEach(c=>animateButter(c,t,dt,1.45))});
- tickAvatars(dt);tickNPC(dt);ensureAllBases(dt);if(started)tickBgmMode();
- for(let i=projectiles.length-1;i>=0;i--){const p=projectiles[i];p.mesh.position.lerp(p.to,dt*7);
-  if(p.mesh.position.distanceTo(p.to)<.7){scene.remove(p.mesh);projectiles.splice(i,1);if(p.onHit)p.onHit()}}
- if(bossMesh){bossMesh.position.y=.68+Math.abs(Math.sin(t*2.2))*.4;bossMesh.rotation.y=Math.sin(t*1.3)*.22;
-  animateButter(bossMesh,t,dt,.68)}
- Object.values(gachaMachines).forEach(m=>{if(m.leverAnim){m.leverAnim.t+=dt*2.4;
-  const k=m.leverAnim.t;m.leverPivot.rotation.x=k<.45?Math.sin(k/.45*Math.PI/2)*1.85:Math.max(0,1.85*(1-(k-.45)*2.2));
-  if(k>1){m.leverPivot.rotation.x=0;m.leverAnim=null}}});
+ tickAvatars(dt);ensureAllBases(dt);if(started)tickBgmMode();
  if(started&&S){const inc=incomePerSec();S.money+=inc*dt;S.stats.earned+=inc*dt;S.stats.playSec+=dt;
   incomeFloatTimer-=dt;if(inc>0&&incomeFloatTimer<=0){incomeFloatTimer=1.15;
    floatText("+"+yen(inc),rnd(35,65),rnd(52,64),"#00a152",20);updateHud()}
   saveTimer-=dt;if(saveTimer<=0){saveTimer=6;saveGame(true);checkMissions()}
-  tickLuck(dt);refreshActionBtn();tickOnlineSync(dt)}
+  tickLuck(dt);tickBoss(dt);refreshActionBtn();tickOnlineSync(dt)}
  if(renderer&&scene&&camera)renderer.render(scene,camera);
 }catch(e){console.error(e)}}
 /* ===== 入力：スティック・ドラッグ回転・ピンチ・タップ ===== */
@@ -1803,16 +1642,6 @@ function tapAt(cx,cy){const v=new THREE.Vector2(cx/innerWidth*2-1,-(cy/innerHeig
      toast("🏃 パキパキしに行く！")}return}
    toast((o.userData.ownerName||"あいて")+"の "+SPECIES[ind.sp].name+" ⚔"+fmt(ind.power)+" "+yen(ind.income)+"/秒");
    pakiSound(ind,.5,20);return}}
- /* 場所タップ：歩いて行って使う（自分の施設＋真ん中のボス門） */
- const stHits=raycaster.intersectObjects(stationVisuals,true);
- for(const h of stHits){let o=h.object;
-  while(o&&!o.userData.facilityId)o=o.parent;
-  if(o){if(o.userData.stationId){const st=stations.find(s=>s.id===o.userData.stationId);
-    if(st){if(distTo(st.x,st.z)<st.r)activateStation(st.id);
-     else{pendingInteract={type:"station",st};walkTarget={x:st.x,z:st.z};
-      toast("🏃 "+st.label.replace(/！$/,"")+"へ行く！")}return}}
-   const slot=slotForPlot(o.userData.facilityPlot),part=participantForSlot(slot);
-   toast("🏠 "+part.name+"の施設だよ（自分の施設は自分の基地の隣）");return}}
  /* 地面タップで歩く */
  const groundPlane=new THREE.Plane(new THREE.Vector3(0,1,0),0);const pt=new THREE.Vector3();
  if(raycaster.ray.intersectPlane(groundPlane,pt)){
@@ -1857,21 +1686,8 @@ function pullGacha(mode){audio();
  gachaWatchdog=setTimeout(()=>{if(activeRoulette&&activeRoulette.reveal)activeRoulette.reveal();
   else{gachaBusy=false;$("roulette").classList.remove("open")}},15000);
  try{
- const machine=gachaMachines[mode];
- if(machine)faceTowards(machine.x,machine.z,4.2);
- if(machine){machine.leverAnim={t:0};
-  const cap=new THREE.Mesh(new THREE.SphereGeometry(.42,16,12),
-   new THREE.MeshStandardMaterial({color:pick([0xff2e63,0x38e1ff,0xffe95c]),roughness:.3}));
-  const fx=machine.faceX||0,fz=machine.faceZ==null?1:machine.faceZ;
-  cap.position.set(machine.x+fx*2.1,1.1,machine.z+fz*2.1);cap.castShadow=true;scene.add(cap);
-  let ct=0;const civ=setInterval(()=>{ct+=.07;
-   cap.position.set(machine.x+fx*(2.1+ct*1.5),1.1-Math.sin(Math.min(1,ct)*Math.PI)*.2+ct*.35,
-    machine.z+fz*(2.1+ct*1.5));
-   cap.rotation.x+=.4;
-   if(ct>=1){clearInterval(civ);scene.remove(cap)}},30);
-  setTimeout(()=>{clearInterval(civ);scene.remove(cap)},1600)}
  leverSound();if(navigator.vibrate)navigator.vibrate(70);
- toast("がちゃん！！！💥");
+ toast("がちゃん！！！💥 ガチャを回すよ");
  if(mode==="rare"){S.money-=cost;updateHud()}
  S.stats.gacha++;
  const ind=rollInd(mode,currentLuck);
@@ -2043,6 +1859,25 @@ function drawButter2D(x,sp,cat,silhouette,at){const W=720,H=720;x.clearRect(0,0,
   x.fillStyle="#fff";x.font="900 34px sans-serif";x.textAlign="center";x.fillText(at.icon,205,-76)}
  x.fillStyle="#1450c8";x.font="900 56px sans-serif";x.textAlign="center";x.fillText("BUTTER",0,112);
  x.restore()}
+/* バター本体が必ず見える描画（失敗・空白ならフォールバックで必ず出す） */
+function drawButterSafe(x,sp,cat,at,silhouette){
+ try{drawButter2D(x,sp,cat,silhouette,at||ATTRS[0]);
+  const d=x.getImageData(300,330,120,140).data;let a=0;
+  for(let i=3;i<d.length;i+=16)a+=d[i];
+  if(a>0)return true}catch(e){console.error(e)}
+ try{x.clearRect(0,0,720,720);x.save();x.translate(360,400);
+  x.fillStyle=silhouette?"#0d0d14":"#ffd83d";
+  x.strokeStyle=silhouette?"#ffffff88":"rgba(120,70,0,.4)";x.lineWidth=8;
+  x.beginPath();
+  if(x.roundRect)x.roundRect(-265,-165,530,330,64);else x.rect(-265,-165,530,330);
+  x.fill();x.stroke();
+  if(!silhouette){x.fillStyle="rgba(255,255,255,.95)";x.fillRect(-265,58,530,72);
+   x.fillStyle="#1450c8";x.font="900 56px sans-serif";x.textAlign="center";
+   x.fillText("BUTTER",0,112);
+   x.font="90px sans-serif";
+   x.fillText(decorEmoji(sp,cat,at||ATTRS[0],3),0,-195)}
+  x.restore()}catch(e){console.error(e)}
+ return false}
 function runRoulette(ind,mode){const sp=SPECIES[ind.sp],cat=CATS[sp.cat];
  const stars=starsOf(ind),tier=rarityTier(cat,stars);
  const ov=$("roulette"),cv=$("roulCanvas"),x=cv.getContext("2d");
@@ -2075,7 +1910,7 @@ function runRoulette(ind,mode){const sp=SPECIES[ind.sp],cat=CATS[sp.cat];
  ov.onclick=e=>{if(!e.target.closest("button"))reveal()};
  function step(){if(revealed||closed)return;
   const cand=seq[i];const ccat=CATS[cand.cat];const prog=i/(steps-1);
-  try{drawButter2D(x,cand,ccat,true);
+  try{drawButterSafe(x,cand,ccat,ATTRS[0],true);
    tone(420+prog*760,620+prog*760,.06,"square",.05);
    if(i===Math.floor(steps*.55)&&tier>=2){
     $("roulWord").innerHTML='<span class="rainbow">'+reachWords[tier]+'</span>';drumRoll(.5)}
@@ -2128,15 +1963,17 @@ function runRoulette(ind,mode){const sp=SPECIES[ind.sp],cat=CATS[sp.cat];
    toast("ガチャ結果を閉じたよ。また回してね🎰")}},90000);
   /* 演出（失敗しても結果表示は残る） */
   try{
+   /* まずバター本体を描く。光は後ろで控えめに、カットインで隠さない */
+   drawButterSafe(x,sp,cat,ATTRS[ind.attr],false);
+   later(()=>{if(!closed)drawButterSafe(x,sp,cat,ATTRS[ind.attr],false)},160);
+   later(()=>{if(!closed)drawButterSafe(x,sp,cat,ATTRS[ind.attr],false)},750);
    if(cat.rank>=.5){const dark=cat.rank>=9.4;
-    const col=dark?"rgba(20,20,40,.95)":cat.color;
-    const col2=dark?"rgba(80,80,120,.55)":(cat.color2||cat.color);
-    glow.style.background=`repeating-conic-gradient(from 0deg, ${col}cc 0 10deg, transparent 10deg 22deg), radial-gradient(circle, ${col2} 0%, transparent 62%)`;
-    glow.style.opacity=tier>=4?1:.82;glow.classList.add("spin")}
-   drawButter2D(x,sp,cat,false,ATTRS[ind.attr]);
+    const col=dark?"rgba(40,40,70,.9)":cat.color;
+    const col2=dark?"rgba(90,90,130,.5)":(cat.color2||cat.color);
+    glow.style.background=`repeating-conic-gradient(from 0deg, ${col}99 0 10deg, transparent 10deg 22deg), radial-gradient(circle, ${col2} 0%, transparent 60%)`;
+    glow.style.opacity=tier>=4?.85:.6;glow.classList.add("spin")}
    pakiSound(ind,1.2,90);
-   if(tier>=2){flashScreen();showCutin(reachWords[tier]+"\n"+cat.icon+" "+cat.name,
-     starsText(ind)+" "+sp.name,tier>=4?2100:1650)}
+   if(tier>=2)flashScreen();
    if(tier>=3)shakeScreen();
    if(tier>=3)rareFlash=Math.max(rareFlash,6);
    confetti([24,40,62,88,112,130][tier]);
@@ -2212,9 +2049,9 @@ function openPaki(ind){audio();pakiInd=ind||[...S.owned].sort((a,b)=>b.power-a.p
  el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();doPaki(1)}})}
 /* ===== 所持・図鑑・合成・売却・その他 ===== */
 function openMenu(tab){audio();tab=tab||"owned";
- const tabs=[["owned","🎒 所持・合成・売却"],["dex","📖 図鑑"],["mission","🏆 実績"],["stats","📊 統計"],["base","🏰 基地"]];
+ const tabs=[["owned","🎒 所持・合成・売却"],["boss","👹 スタメン"],["dex","📖 図鑑"],["mission","🏆 実績"],["stats","📊 統計"],["base","🏰 基地"]];
  let html=`<div class="row" style="margin-bottom:8px">${tabs.map(([k,n])=>`<button class="${tab===k?"act":"act2"}" data-tab="${k}">${n}</button>`).join("")}</div>
- <p class="small" style="margin:2px 0 6px">🏃 施設は自分の基地の両隣に1人1つずつ（東：ガチャ・合成・図鑑・売却・パキパキ台／西：台座・オンライン・セーブ）。レーンとボス門は真ん中共通だよ</p><div id="menuBody"></div>`;
+ <p class="small" style="margin:2px 0 6px">下のボタンからガチャ・合成・図鑑・売却・パキパキ・オンライン・セーブがすぐ開けるよ。ボスは定期的に襲来するから、👹スタメン3体を決めておいてね！</p><div id="menuBody"></div>`;
  openSheet("📚 メニュー",html);
  document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>openMenu(b.dataset.tab));
  const body=$("menuBody");
@@ -2258,6 +2095,14 @@ function openMenu(tab){audio();tab=tab||"owned";
     <div>${has?s.name:"？？？"}</div><span class="badge" style="background:linear-gradient(90deg,${CATS[s.cat].color},${CATS[s.cat].color2})${CATS[s.cat].name==="秘密"?";color:#fff":""}">${CATS[s.cat].icon} ${CATS[s.cat].name}</span>
     <div class="small">No.${s.id+1}${has?" ／ "+has+"体":""}</div></div>`}).join("")};
   render(-1);$("dexFilter").onchange=e=>render(+e.target.value)}
+ else if(tab==="boss"){ensureBossTeam();
+  body.innerHTML=`<p style="font-weight:900;text-align:center">👹 ボスは定期的に襲来するよ！<br>
+  <span class="gold" style="font-size:19px">${bossChipText()}</span><br>
+  <span class="small">襲来したら専用フィールドで、選んだスタメン3体と戦うよ。3体タップで選んでね（最大3体）</span></p>
+  <div class="row" style="justify-content:center"><button class="act2" id="autoTeamBtn">⚔ 最強の3体にする</button></div>
+  <div id="menuPick" style="margin-top:8px">${bossPickHtml()}</div>`;
+  $("autoTeamBtn").onclick=()=>{autoBossTeam();saveGame(true);openMenu("boss")};
+  bindBossPick($("menuPick"),()=>openMenu("boss"))}
  else if(tab==="mission"){body.innerHTML=MISSIONS.map(m=>{const done=S.missionsDone[m.id];
    const cur=Math.min(m.goal,m.get());return `<div class="card"><div class="row" style="justify-content:space-between">
    <b>${done?"✅":"🏆"} ${m.name}</b><span class="gold">報酬 ${yen(m.reward)}</span></div>
@@ -2285,6 +2130,10 @@ function openMenu(tab){audio();tab=tab||"owned";
    banner("🏰 基地レベル "+S.baseLv+"！！",2000);fanfare(true);confetti(90);updateHud();saveGame(true);openMenu("base")};
   const ex=$("expand2");if(ex)ex.onclick=()=>{activateStation("expand");openMenu("base")}}}
 bindTap($("menuBtn"),()=>{if(started)openMenu("owned")});
+document.querySelectorAll("[data-menu]").forEach(b=>b.onclick=()=>{
+ if(!started)return;audio();activateStation(b.dataset.menu)});
+bindTap($("onlineChip"),()=>{if(started)openOnline()});
+bindTap($("bossChip"),()=>{if(started&&!bossActive)openMenu("boss")});
 const MISSIONS=[
 {id:"earn1",name:"累計 ¥10K 稼ぐ",goal:10000,reward:2000,get:()=>S.stats.earned},
 {id:"earn2",name:"累計 ¥1M 稼ぐ",goal:1000000,reward:120000,get:()=>S.stats.earned},
@@ -2302,158 +2151,258 @@ function checkMissions(){if(!S||!started)return;MISSIONS.forEach(m=>{
  if(!S.missionsDone[m.id]&&m.get()>=m.goal){S.missionsDone[m.id]=1;S.money+=m.reward;
   banner("🏆 実績達成！\n"+m.name+"\n報酬 "+yen(m.reward),2600);fanfare(true);confetti(80);updateHud()}})}
 function baseUpCost(){return Math.round(20000*Math.pow(6,S.baseLv-1))}
-/* ===== ボス戦 ===== */
+/* ===== ボス戦：定期襲来＋専用フィールド＋スタメン3体 =====
+   自主的に挑む形ではなく、カウントダウンが0になるとボスが襲来する。
+   戦闘は通常画面と一目で違う専用フィールド（暗い舞台）で行う。 */
 const BOSSES=[
-{name:"ボス",icon:"👹",hp:.55,dps:.016,reward:2.2,color:0xff7b00,scale:2.6,boostRank:4},
-{name:"ボス＋",icon:"👺",hp:1.05,dps:.03,reward:4.5,color:0xff2e63,scale:3.0,boostRank:5},
-{name:"ボス＋＋",icon:"😈",hp:1.9,dps:.052,reward:9,color:0xa100f2,scale:3.5,boostRank:7},
-{name:"悪魔的ボス",icon:"👿",hp:3.4,dps:.088,reward:20,color:0x5e0a8a,scale:4.0,boostRank:9},
-{name:"最強",icon:"💀👑",hp:5.8,dps:.145,reward:55,color:0x160a2e,scale:4.7,boostRank:11}];
-let bossActive=false,activeVote=null,lastClosedVoteSession=null;
-function teamInds(){const placed=S.placed.map(u=>S.owned.find(o=>o.uid===u)).filter(Boolean);
- return placed.length?placed:[...S.owned].sort((a,b)=>b.power-a.power).slice(0,6)}
-function voteCounts(){const v=[0,0,0,0,0];
- if(activeVote)Object.values(activeVote.bySlot).forEach(x=>{if(v[x]!=null)v[x]++});
- return v}
-function renderVote(){if(!activeVote)return;const votes=voteCounts();
- const tot=Math.max(1,votes.reduce((a,b)=>a+b,0));
- votes.forEach((v,i)=>{const f=$("vf"+i),c=$("vc"+i);
-  if(f)f.style.width=v/tot*100+"%";if(c)c.textContent=v+"票"});
- const vv=$("voteVoters");
- if(vv){const entries=Object.entries(activeVote.bySlot).sort((a,b)=>a[0]-b[0]);
-  vv.innerHTML=entries.length?entries.map(([slot,v])=>{const part=participantForSlot(+slot);
-   return `<span class="badge" style="background:#ffe9a8">${escHtml(part.icon||"🌐")} ${escHtml(part.name)} → ${BOSSES[v].icon}${BOSSES[v].name}</span>`}).join("")
-   :'<span class="small">まだ誰も投票してないよ</span>'}
- const st=$("voteStatus");
- if(st&&!activeVote.closed){const remain=Math.max(0,Math.ceil((activeVote.deadline-Date.now())/1000));
-  const n=Object.keys(activeVote.bySlot).length;
-  st.textContent=(activeVote.bySlot[mySlot]!=null?"投票した！集計中… ":"投票してね！")+
-   "（"+n+"/6人・締切まで"+remain+"秒）"}}
-function applyVote(session,slot,vote){
- if(session&&session===lastClosedVoteSession)return;
- if(!activeVote||activeVote.closed){
-  if(session&&!bossActive)openBossVote(session,true);else return}
- if(activeVote.session!==session)return;
- if(activeVote.bySlot[slot]!=null)return; /* 1人1票 */
- if(vote<0||vote>4)return;
- activeVote.bySlot[slot]=vote;
- if(slot!==mySlot)tone(rnd(600,1000),1200,.06,"square",.035);
- renderVote();
- if(Object.keys(activeVote.bySlot).length>=6&&!activeVote.closing){
-  activeVote.closing=true;setTimeout(closeVote,800)}}
-function closeVote(){if(!activeVote||activeVote.closed)return;
- activeVote.closed=true;lastClosedVoteSession=activeVote.session;
- clearInterval(activeVote.timer);
- const votes=voteCounts();const win=votes.indexOf(Math.max(...votes));
- const st=$("voteStatus");
- if(st)st.innerHTML="決定！！ "+BOSSES[win].icon+" <b>"+BOSSES[win].name+"</b> が来る！！（"+votes[win]+"票）";
- renderVote();orchestraHit(3);alarmSound();confetti(50);
- setTimeout(()=>{activeVote=null;closeSheet();startBoss(win)},1400)}
-function openBossVote(sessionId,fromRemote){audio();
- if(bossActive){if(!fromRemote)toast("ボス戦の真っ最中！");return}
- const session=sessionId||("v"+Date.now().toString(36)+"-"+mySlot+"-"+ri(100,999));
- if(activeVote&&!activeVote.closed&&activeVote.session===session)return;
- if(activeVote&&!activeVote.closed&&fromRemote)return;
- const team=teamInds();
- if(!team.length&&!fromRemote){toast("まずバターをゲットしてね🧈");return}
- activeVote={session,bySlot:{},closed:false,closing:false,deadline:Date.now()+10000,timer:null};
- const roster=[0,1,2,3,4,5].map(slot=>{const part=participantForSlot(slot);
-  return `<span class="badge" style="background:${slot===mySlot?"#ffe95c":"#e3f2fd"};border:2.5px solid ${part.css||"#b39ddb"}">${escHtml(part.icon||"🌐")} ${escHtml(part.name)}${part.kind==="npc"?"(NPC)":part.kind==="human"?"🌐":""}</span>`}).join("");
- openSheet("👹 ボス投票（6人）",`<p style="font-weight:900;text-align:center">どのボスと戦う？6人全員の投票で決まる！<br>
- <span class="small">${onlineMode==="offline"?"NPC5人も投票してくるよ":"オンラインの人＋NPCで投票中🌐"} ／ 味方⚔${fmt(team.reduce((a,o)=>a+o.power,0))}</span></p>
- <div class="row" style="justify-content:center">${roster}</div>
- <div id="voteList">${BOSSES.map((b,i)=>`<button class="voteopt" data-vote="${i}"><div class="fill" id="vf${i}"></div>
-  <span>${b.icon} ${b.name}　<span class="gold">報酬×${b.reward}</span>　<span id="vc${i}">0票</span></span></button>`).join("")}</div>
- <div id="voteVoters" class="row" style="justify-content:center;margin:6px 0"></div>
- <p id="voteStatus" style="text-align:center;font-weight:900" class="gold">投票してね！</p>`);
- document.querySelectorAll("[data-vote]").forEach(b=>b.onclick=()=>{
-  if(!activeVote||activeVote.closed||activeVote.bySlot[mySlot]!=null)return;
-  const v=+b.dataset.vote;
-  sendMsg("vote",{session,vote:v,fromSlot:mySlot});
-  tone(900,1500,.14,"triangle",.13);
-  applyVote(session,mySlot,v)});
- if(!fromRemote)sendMsg("voteStart",{session,fromSlot:mySlot});
- /* NPCの票はホスト（オフラインは自分）が決めて全員に共有する */
- if(onlineMode!=="guest"){
-  [0,1,2,3,4,5].filter(slot=>slot!==mySlot&&!humanStates[slot]).forEach((slot,idx)=>{
-   setTimeout(()=>{if(!activeVote||activeVote.session!==session||activeVote.closed)return;
-    const w=NPC_DEFS[slot].voteW;let r=rnd(0,100),i=0;
-    while(i<4&&r>w[i]){r-=w[i];i++}
-    sendMsg("vote",{session,vote:i,fromSlot:slot,npc:true});
-    applyVote(session,slot,i)},750+idx*700+rnd(0,450))})}
- activeVote.timer=setInterval(()=>{if(!activeVote||activeVote.session!==session)return;
-  renderVote();if(Date.now()>=activeVote.deadline)closeVote()},250);
- renderVote()}
-function startBoss(tier){const B=BOSSES[tier],team=teamInds();
+{name:"ボス",icon:"👹",hp:.55,dps:.016,reward:2.2,color:0xff7b00,boostRank:4},
+{name:"ボス＋",icon:"👺",hp:1.05,dps:.03,reward:4.5,color:0xff2e63,boostRank:5},
+{name:"ボス＋＋",icon:"😈",hp:1.9,dps:.052,reward:9,color:0xa100f2,boostRank:7},
+{name:"悪魔的ボス",icon:"👿",hp:3.4,dps:.088,reward:20,color:0x5e0a8a,boostRank:9},
+{name:"最強",icon:"💀👑",hp:5.8,dps:.145,reward:55,color:0x160a2e,boostRank:11}];
+let bossActive=false,bossPending=false,bossPendingTier=null,bossNextIn=150,bossWarned=false,bossSession=null;
+function bossTierFor(){return clamp(Math.floor((S?S.stats.bossWin:0)/2),0,4)}
+function validBossTeamUids(){
+ if(!S||!Array.isArray(S.bossTeam))return [];
+ return S.bossTeam.filter((uid,i,a)=>a.indexOf(uid)===i&&S.owned.some(o=>o.uid===uid)).slice(0,3)}
+function autoBossTeam(){
+ S.bossTeam=[...S.owned].sort((a,b)=>b.power-a.power).slice(0,3).map(o=>o.uid);
+ return S.bossTeam}
+function ensureBossTeam(){
+ if(!S)return [];
+ let uids=validBossTeamUids();
+ const want=Math.min(3,S.owned.length);
+ if(uids.length<want){
+  const rest=[...S.owned].sort((a,b)=>b.power-a.power)
+   .filter(o=>!uids.includes(o.uid)).slice(0,want-uids.length).map(o=>o.uid);
+  uids=uids.concat(rest)}
+ S.bossTeam=uids;return uids}
+function selectedTeam(){
+ return ensureBossTeam().map(uid=>S.owned.find(o=>o.uid===uid)).filter(Boolean)}
+function toggleBossPick(uid){
+ let uids=validBossTeamUids();
+ if(uids.includes(uid))uids=uids.filter(u=>u!==uid);
+ else if(uids.length>=3){toast("スタメンは3体までだよ！外してから選んでね");hitSound(false);return false}
+ else uids.push(uid);
+ S.bossTeam=uids;saveGame(true);tone(800,1300,.1,"triangle",.1);return true}
+function bossPickHtml(){
+ const uids=validBossTeamUids();
+ const sorted=[...S.owned].sort((a,b)=>b.power-a.power);
+ if(!sorted.length)return '<p style="font-weight:900;color:#fff">まだバターがいない…ガチャやレーンでゲットしてね🧈</p>';
+ return '<div class="pickgrid">'+sorted.map(ind=>{
+  const sel=uids.includes(ind.uid),sp=SPECIES[ind.sp];
+  return `<button type="button" class="pickcard ${sel?"sel":""}" data-pick="${ind.uid}">
+   <span class="selmark">${sel?"⭐ スタメン":""}</span>${miniHtml(ind)}
+   <div>${sp.name}</div>${badges(ind)}
+   <div class="small">⚔${fmt(ind.power)}　攻撃 ${fmt(ind.atk)}</div></button>`}).join("")+"</div>"}
+function bindBossPick(container,rerender){
+ if(!container)return;
+ container.querySelectorAll("[data-pick]").forEach(b=>b.onclick=()=>{
+  if(toggleBossPick(+b.dataset.pick))rerender()})}
+function fmtCountdown(sec){sec=Math.max(0,Math.ceil(sec));
+ return Math.floor(sec/60)+":"+String(sec%60).padStart(2,"0")}
+function bossChipText(){
+ if(bossActive)return "👹 ボス襲来中！！";
+ if(bossPending)return "👹 ボス襲来！まもなく始まる…";
+ if(bossNextIn<=30)return "⚠️ ボス襲来まで "+fmtCountdown(bossNextIn)+"！";
+ return "👹 次のボス襲来まで "+fmtCountdown(bossNextIn)}
+let bossChipCache="";
+function updateBossChip(){
+ const chip=$("bossChip");if(!chip||!started)return;
+ const txt=bossChipText();
+ if(txt!==bossChipCache){bossChipCache=txt;chip.textContent=txt}
+ chip.classList.toggle("hot",bossActive||bossPending||bossNextIn<=30)}
+function tickBoss(dt){
+ if(!started||!S||bossActive)return;
+ if(bossPending){tryStartBossInvasion(bossPendingTier,true);updateBossChip();return}
+ bossNextIn-=dt;
+ if(bossNextIn<=30&&!bossWarned){bossWarned=true;
+  banner("⚠️ ボス襲来まであと30秒！\nスタメン3体を確認してね",2600);
+  alarmSound();toast("👹 上の👹ボタンでスタメン3体を選べるよ")}
+ if(bossNextIn<=0){bossPending=true;bossPendingTier=bossTierFor();
+  tryStartBossInvasion(bossPendingTier,false)}
+ updateBossChip()}
+function tryStartBossInvasion(tier,fromRemote){
+ if(bossActive||!started||!S)return;
+ if(gachaBusy||$("roulette").classList.contains("open")
+  ||$("sheet").classList.contains("open")){updateBossChip();return}
+ if(!S.owned.length){bossPending=false;bossPendingTier=null;
+  bossNextIn=90;bossWarned=false;
+  toast("👹 ボスが来たけどバターがいない…90秒後にまた来るよ。ガチャでゲットしてね");
+  updateBossChip();return}
+ startBossPrep(tier==null?bossTierFor():clamp(tier,0,4),fromRemote)}
+function bossInvasionFromRemote(tier){
+ if(bossActive)return;
+ bossPending=true;bossPendingTier=clamp(tier==null?bossTierFor():tier,0,4);
+ bossNextIn=0;tryStartBossInvasion(bossPendingTier,true)}
+function bossHpFor(team,tier){
+ const teamPower=Math.max(300,team.reduce((a,o)=>a+o.power,0));
+ return Math.round(teamPower*BOSSES[tier].hp)}
+function renderBossTeamRow(){
+ const team=selectedTeam(),row=$("bossTeamRow");
+ row.innerHTML=[0,1,2].map(i=>{
+  const ind=team[i];
+  if(!ind)return '<div class="teamcard empty">空き<br><span class="small">下から選んでね</span></div>';
+  const sp=SPECIES[ind.sp];
+  return `<div class="teamcard" id="teamCard${i}">
+   <canvas width="720" height="720" data-team-canvas="${i}"></canvas>
+   <div>${sp.name}</div><div class="small" style="color:#ffe95c">⚔${fmt(ind.power)} 攻撃 ${fmt(ind.atk)}</div></div>`}).join("");
+ team.forEach((ind,i)=>{
+  const cv=row.querySelector('[data-team-canvas="'+i+'"]');
+  if(cv)drawButterSafe(cv.getContext("2d"),SPECIES[ind.sp],
+   CATS[SPECIES[ind.sp].cat],ATTRS[ind.attr],false)})}
+function renderBossHp(){
+ if(!bossSession)return;
+ const bs=bossSession;
+ $("bossHpName").textContent=bs.B.icon+" "+bs.B.name;
+ $("bossHp2").style.width=clamp(bs.bossHp/bs.bossMax*100,0,100)+"%";
+ $("bossHpTxt2").textContent=fmt(Math.max(0,bs.bossHp))+" / "+fmt(bs.bossMax);
+ $("teamHp2").style.width=clamp(bs.teamHp/bs.teamMax*100,0,100)+"%";
+ $("teamHpTxt").textContent=fmt(Math.max(0,bs.teamHp))+" / "+fmt(bs.teamMax)}
+function bossFloat(txt,xPct,yPct,color,size){
+ const fx=$("bossFx");if(!fx)return;
+ const d=document.createElement("div");d.className="dmgfloat";d.textContent=txt;
+ d.style.left=xPct+"%";d.style.top=yPct+"%";d.style.color=color||"#ffe95c";
+ d.style.fontSize=(size||24)+"px";fx.appendChild(d);
+ setTimeout(()=>d.remove(),1100)}
+function startBossPrep(tier,fromRemote){
+ const B=BOSSES[tier];
+ bossActive=true;bossPending=false;bossPendingTier=null;bossWarned=false;
+ ensureBossTeam();
+ const ind=makeInd(rollSpecies("rare",8,tier>=3?9:null),tier>=3?12:11,2.2);
+ bossSession={tier,B,ind,phase:"prep",bossHp:1,bossMax:1,teamHp:1,teamMax:1,iv:null};
+ $("bossField").classList.add("open");
+ $("bossFieldTitle").textContent=B.icon+" "+B.name+" 襲来！！";
+ drawButterSafe($("bossCanvas").getContext("2d"),SPECIES[ind.sp],
+  CATS[SPECIES[ind.sp].cat],ATTRS[ind.attr],false);
+ $("bossNamePlate").innerHTML=SPECIES[ind.sp].name+"<br>"+badges(ind);
+ showCutin(B.icon+" "+B.name+" 襲来！！","専用フィールドで迎え撃とう！",2000);
+ flashScreen();shakeScreen();orchestraHit(Math.min(5,3+tier));alarmSound();
+ if(navigator.vibrate)navigator.vibrate([80,50,80,50,160]);
+ if(!fromRemote&&onlineMode==="host")sendMsg("bossInvasion",{tier});
+ renderBossPrep();updateBossChip()}
+function renderBossPrep(){
+ if(!bossSession||bossSession.phase!=="prep")return;
+ const team=selectedTeam(),bs=bossSession;
+ const teamPower=Math.max(300,team.reduce((a,o)=>a+o.power,0));
+ bs.bossMax=bossHpFor(team,bs.tier);bs.bossHp=bs.bossMax;
+ bs.teamMax=Math.round(teamPower*2);bs.teamHp=bs.teamMax;
+ renderBossTeamRow();renderBossHp();
+ $("bossLog2").textContent="定期襲来だよ！スタメン3体を選んで「戦う」を押してね（味方⚔"+fmt(teamPower)+"）";
+ $("bossPick").innerHTML='<div style="color:#fff;font-weight:900;margin-bottom:4px">⭐ スタメン3体を選ぶ（タップで入れ替え）</div>'
+  +bossPickHtml();
+ bindBossPick($("bossPick"),renderBossPrep);
+ $("bossBtns").innerHTML=
+  '<button class="act2" id="bossAutoBtn">⚔ 最強の3体</button>'
+  +'<button class="act" id="bossFightBtn" '+(team.length?"":"disabled")+'>⚔ スタメン'+team.length+'体で戦う！</button>';
+ $("bossAutoBtn").onclick=()=>{autoBossTeam();saveGame(true);renderBossPrep()};
+ $("bossFightBtn").onclick=startBossBattle}
+function startBossBattle(){
+ if(!bossSession||bossSession.phase!=="prep")return;
+ const team=selectedTeam();
  if(!team.length){toast("まずバターをゲットしてね🧈");return}
+ const bs=bossSession,B=bs.B;
+ bs.phase="battle";bs.team=team;
  const teamPower=Math.max(300,team.reduce((a,o)=>a+o.power,0));
  const synergy=1+new Set(team.map(o=>o.attr)).size*.03;
- let bossHp=Math.round(teamPower*B.hp*rnd(.9,1.1)),bossMax=bossHp;
- let teamHp=Math.round(teamPower*2*synergy),teamMax=teamHp;
- bossActive=true;showCutin(B.icon+" "+B.name+" 出現！！","オートバトル開始！",2200);orchestraHit(Math.min(5,3+tier));alarmSound();
- toast("👹 ボスは真ん中、レーンの上！");faceTowards(16,0,4.5);
- if(bossMesh)scene.remove(bossMesh);
- const bossInd=makeInd(rollSpecies("rare",8,tier>=3?9:null),tier>=3?12:11,2.2);
- bossMesh=makeButter(bossInd,B.scale);
- const aura=new THREE.Mesh(new THREE.TorusGeometry(1.7,.13,10,40),new THREE.MeshBasicMaterial({color:B.color}));
- aura.rotation.x=Math.PI/2;aura.position.y=.15;bossMesh.add(aura);
- /* ボスも黄色いバターのまま（オーラと看板で表現） */
- bossMesh.position.set(16,.68,0);scene.add(bossMesh);
- const lb=textSign(B.icon+" "+B.name,"⚔"+fmt(bossMax),"#ff2e63",6.4);
- const bbs=bossMesh.userData.baseScale;
- lb.scale.set(lb.scale.x/bbs,lb.scale.y/bbs,1);
- lb.position.set(0,(bossMesh.userData.labelY+1.2)/bbs,0);bossMesh.add(lb);
- $("bossHud").classList.add("open");$("bossName").textContent=B.icon+" "+B.name;
- function renderHp(){$("bossHp").style.width=clamp(bossHp/bossMax*100,0,100)+"%";
-  $("teamHp").style.width=clamp(teamHp/teamMax*100,0,100)+"%";
-  $("bossHpTxt").textContent=fmt(Math.max(0,bossHp))+" / "+fmt(bossMax)}
- renderHp();$("bossLog").textContent="味方"+team.length+"体が一斉攻撃！（属性シナジー×"+synergy.toFixed(2)+"）";
+ bs.synergy=synergy;
+ bs.bossMax=Math.round(bossHpFor(team,bs.tier)*rnd(.9,1.1));bs.bossHp=bs.bossMax;
+ bs.teamMax=Math.round(teamPower*2*synergy);bs.teamHp=bs.teamMax;
+ $("bossPick").innerHTML="";$("bossBtns").innerHTML="";
+ $("bossFieldTitle").textContent="⚔ "+B.icon+" "+B.name+" 戦 ⚔";
+ renderBossTeamRow();renderBossHp();
+ $("bossLog2").textContent="スタメン3体が一斉攻撃！（属性シナジー×"+synergy.toFixed(2)+"）";
+ orchestraHit(3);alarmSound();
  let turn=0;
- const iv=setInterval(()=>{turn++;
-  team.forEach((ind,i)=>{setTimeout(()=>{if(!bossActive)return;
-   const crit=Math.random()<.16;const dmg=Math.round(ind.atk*synergy*rnd(.8,1.25)*(crit?2.4:1));
-   const from=new THREE.Vector3();const mesh=baseGroup.children.find(c=>c.userData.ind&&c.userData.ind.uid===ind.uid);
-   if(mesh)mesh.getWorldPosition(from);else from.set(rnd(-14,14),3,-40);
-   const orb=new THREE.Mesh(new THREE.SphereGeometry(crit?.4:.26,12,10),
-    new THREE.MeshBasicMaterial({color:ATTRS[ind.attr].color}));
-   orb.position.copy(from).add(new THREE.Vector3(0,1.4,0));scene.add(orb);
-   projectiles.push({mesh:orb,to:new THREE.Vector3(16+rnd(-1.4,1.4),3.4,0),onHit:()=>{
-    bossHp-=dmg;hitSound(crit);pakiSound(ind,crit?1.2:.55,60);
-    floatText((crit?"CRITICAL! ":"")+fmt(dmg),rnd(38,62),rnd(30,46),crit?"#ff2e63":"#ff8f00",crit?31:22);
-    if(bossMesh){bossMesh.rotation.z=rnd(-.09,.09);setTimeout(()=>bossMesh&&(bossMesh.rotation.z=0),130)}
-    renderHp();if(bossHp<=0)finish(true)}})},i*150)});
-  setTimeout(()=>{if(!bossActive||bossHp<=0)return;
-   const dmg=Math.round(teamPower*B.dps*rnd(.75,1.3));teamHp-=dmg;hitSound(true);
+ bs.iv=setInterval(()=>{
+  if(!bossSession||bossSession.phase!=="battle")return;
+  turn++;
+  team.forEach((ind,i)=>{setTimeout(()=>{
+   if(!bossSession||bossSession.phase!=="battle"||bs.bossHp<=0)return;
+   const crit=Math.random()<.16;
+   const dmg=Math.round(ind.atk*synergy*rnd(.8,1.25)*(crit?2.4:1));
+   bs.bossHp-=dmg;
+   const card=$("teamCard"+i);
+   if(card){card.classList.add("attack");setTimeout(()=>card.classList.remove("attack"),340)}
+   const bc=$("bossCanvas");
+   bc.classList.remove("hit");void bc.offsetWidth;bc.classList.add("hit");
+   hitSound(crit);pakiSound(ind,crit?1.2:.55,60);
+   bossFloat((crit?"CRITICAL! ":"")+fmt(dmg),rnd(34,66),rnd(8,30),
+    crit?"#ff5ce1":"#ffe95c",crit?32:24);
+   renderBossHp();
+   if(bs.bossHp<=0)finishBoss(true)},i*260)});
+  setTimeout(()=>{
+   if(!bossSession||bossSession.phase!=="battle"||bs.bossHp<=0)return;
+   const dmg=Math.round(teamPower*B.dps*rnd(.75,1.3));
+   bs.teamHp-=dmg;hitSound(true);
    if(navigator.vibrate)navigator.vibrate(70);
-   floatText(B.name+"の攻撃 -"+fmt(dmg),rnd(25,60),62,"#ff2e63",21);
-   $("bossLog").textContent=B.name+"が暴れてる！味方HP "+fmt(Math.max(0,teamHp));
-   renderHp();if(teamHp<=0)finish(false)},650);
-  if(turn>90)finish(bossHp<bossMax*.25);
- },1150);
- function finish(win){if(!bossActive)return;bossActive=false;clearInterval(iv);
-  $("bossHud").classList.remove("open");
-  if(bossMesh){scene.remove(bossMesh);bossMesh=null}
-  if(win){S.stats.bossWin++;const reward=Math.round(bossMax*B.reward*.14+incomePerSec()*60*(tier+1)+2000*(tier+1));
-   S.money+=reward;S.stats.earned+=reward;
-   const prize=rollInd("rare",Math.max(currentLuck,4+tier*6),B.boostRank);
-   showCutin("🎉 "+B.name+" 撃破！！","報酬 "+yen(reward)+" ／ ごほうびバターが来る！",2300);
-   flashScreen();shakeScreen();pachinkoFanfare(4);orchestraHit(5);confetti(110);coinFly(12);
-   setTimeout(()=>{if(gachaBusy)return;gachaBusy=true;clearGachaWatchdog();gachaWatchdog=setTimeout(()=>{if(activeRoulette)activeRoulette.reveal();else gachaBusy=false},15000);runRoulette(prize,"rare")},950)}
-  else{S.stats.bossLose++;const consolation=Math.round(300*(tier+1)+incomePerSec()*12);
-   S.money+=consolation;banner("💀 負けた…\nでも "+yen(consolation)+" もらった",2600);hitSound(true)}
-  updateHud();saveGame(true);checkMissions();sendState()}}
+   [0,1,2].forEach(i=>{const card=$("teamCard"+i);
+    if(card){card.classList.add("hit");setTimeout(()=>card.classList.remove("hit"),320)}});
+   bossFloat(B.name+"の攻撃 -"+fmt(dmg),50,rnd(52,64),"#ff8fab",22);
+   $("bossLog2").textContent=B.name+"が暴れてる！味方HP "+fmt(Math.max(0,bs.teamHp));
+   renderBossHp();
+   if(bs.teamHp<=0)finishBoss(false)},900);
+  if(turn>90)finishBoss(bs.bossHp<bs.bossMax*.25);
+ },1250)}
+function closeBossField(){
+ if(bossSession&&bossSession.iv)clearInterval(bossSession.iv);
+ bossSession=null;bossActive=false;bossPending=false;bossPendingTier=null;
+ bossNextIn=rnd(240,360);bossWarned=false;
+ $("bossField").classList.remove("open");
+ updateBossChip()}
+function finishBoss(win){
+ if(!bossSession||bossSession.phase!=="battle")return;
+ const bs=bossSession,B=bs.B;
+ bs.phase="result";
+ if(bs.iv)clearInterval(bs.iv);
+ if(win){S.stats.bossWin++;
+  const reward=Math.round(bs.bossMax*B.reward*.14+incomePerSec()*60*(bs.tier+1)+2000*(bs.tier+1));
+  S.money+=reward;S.stats.earned+=reward;
+  const prize=rollInd("rare",Math.max(currentLuck,4+bs.tier*6),B.boostRank);
+  $("bossFieldTitle").textContent="🎉 "+B.name+" 撃破！！";
+  $("bossLog2").innerHTML="報酬 <b class='gold'>"+yen(reward)+"</b> ゲット！ごほうびバターが待ってるよ🎁";
+  flashScreen();shakeScreen();pachinkoFanfare(4);orchestraHit(5);confetti(110);coinFly(12);
+  $("bossBtns").innerHTML='<button class="act" id="bossPrizeBtn">🎁 ごほうびバターを受け取る</button>';
+  $("bossPrizeBtn").onclick=()=>{
+   closeBossField();
+   if(gachaBusy)return;
+   gachaBusy=true;clearGachaWatchdog();
+   gachaWatchdog=setTimeout(()=>{if(activeRoulette)activeRoulette.reveal();else gachaBusy=false},15000);
+   runRoulette(prize,"rare")}}
+ else{S.stats.bossLose++;
+  const consolation=Math.round(300*(bs.tier+1)+incomePerSec()*12);
+  S.money+=consolation;
+  $("bossFieldTitle").textContent="💀 負けた…";
+  $("bossLog2").innerHTML="でも <b class='gold'>"+yen(consolation)+"</b> もらった。スタメンを鍛えて次の襲来に備えよう！";
+  hitSound(true);
+  $("bossBtns").innerHTML='<button class="act2" id="bossCloseBtn">閉じる（次の襲来に備える）</button>';
+  $("bossCloseBtn").onclick=closeBossField}
+ updateHud();saveGame(true);checkMissions();sendState();updateBossChip()}
 
 /* ===== オンライン（PeerJS・最大6人＝ホスト＋ゲスト5人、ホスト中継） =====
    約束事：ICE disconnectedは切断にしない／重要メッセージは連番＋ack再送／
-   バージョン違いは警告して接続継続／通信ログ＋手動再送。空き基地はNPCが入る。 */
+   バージョン違いは警告して接続継続／通信ログ＋手動再送。空き基地は空きのまま。 */
 let peer=null,onlineCode="",netLog=[],connInfos=[],hostInfo=null,onlineSyncTimer=12;
 let onlineBusy="",onlineError="",onlineRetry="",lastJoinCode="",hostAttempts=0,onlineTimers=[];
 function logNet(m){netLog.push(new Date().toLocaleTimeString()+" "+m);if(netLog.length>80)netLog.shift();
  const el=$("netLog");if(el){el.textContent=netLog.join("\n");el.scrollTop=el.scrollHeight}}
 function onlineLater(fn,ms){const id=setTimeout(fn,ms);onlineTimers.push(id);return id}
 function clearOnlineTimers(){onlineTimers.forEach(id=>clearTimeout(id));onlineTimers=[]}
+function updateOnlineChip(){
+ const chip=$("onlineChip");if(!chip)return;
+ let txt="";
+ if(onlineBusy)txt="🟡 オンライン接続中…";
+ else if(onlineMode==="host")txt="🟢 ホスト中 コード "+onlineCode+"（"+humanCount()+"/6人）";
+ else if(onlineMode==="guest")txt="🟢 オンライン参加中（"+humanCount()+"/6人）";
+ else if(onlineError)txt="⚠️ オンライン失敗（タップで再試行）";
+ chip.textContent=txt;
+ chip.classList.toggle("show",!!txt&&started);
+ const sub=$("onlineMenuSub");
+ if(sub)sub.textContent=onlineBusy?"接続中…"
+  :onlineMode==="host"?"コード "+onlineCode+"・"+humanCount()+"/6人"
+  :onlineMode==="guest"?"参加中・"+humanCount()+"/6人":"4文字コード"}
 function setOnlineError(msg,retry){onlineError=msg;onlineRetry=retry||"";onlineBusy="";
- logNet("エラー: "+msg);toast("🌐 "+msg);refreshOnlineIfOpen()}
+ logNet("エラー: "+msg);toast("🌐 "+msg);updateOnlineChip();refreshOnlineIfOpen()}
 function peerErrorText(type){return {
  "peer-unavailable":"そのコードの部屋が見つからなかったよ。ホストが部屋を作ってコードが出てから、もう一度入ってね",
  "unavailable-id":"コードが他の部屋と重なったよ。新しいコードで作り直すね",
@@ -2565,13 +2514,13 @@ function handleMsg(m,info){if(!m||typeof m!=="object")return;
    toast("🌐 "+joinName+"が参加！（"+humanCount()+"/6人）");
    broadcast("notice",{text:"🌐 "+joinName+"が参加したよ！（"+humanCount()+"/6人）"},info);
    sendPos(true);
-   fanfare(false);confetti(50);refreshOnlineIfOpen()}
+   fanfare(false);confetti(50);updateOnlineChip();refreshOnlineIfOpen()}
   else sendState()}
  else if(m.type==="welcome"&&onlineMode==="guest"){
   mySlot=pl.slot;onlineBusy="";onlineError="";onlineRetry="";clearOnlineTimers();
   applyRoster(pl.entries||[]);rebuildOtherBases();
   banner("🌐 オンライン接続！！\n"+(myProfile().name?myProfile().name+"として参加！":"あなたはプレイヤー"+(mySlot+1))+"（最大6人）",2800);
-  fanfare(false);confetti(60);sendState();sendPos(true);refreshOnlineIfOpen()}
+  fanfare(false);confetti(60);sendState();sendPos(true);updateOnlineChip();refreshOnlineIfOpen()}
  else if(m.type==="roster"&&onlineMode==="guest")applyRoster(pl.entries||[]);
  else if(m.type==="state"){
   if(onlineMode==="host"){const slot=assignSlot(info);if(slot==null)return;
@@ -2580,13 +2529,8 @@ function handleMsg(m,info){if(!m||typeof m!=="object")return;
   else if(onlineMode==="guest"){const slot=pl.slot!=null?pl.slot:0;
    if(pl.slot==null&&mySlot===0){mySlot=1;rebuildOtherBases()} /* 旧バージョンのホスト */
    applyHumanState(slot,pl);refreshOnlineIfOpen()}}
- else if(m.type==="voteStart"){openBossVote(pl.session,true);
-  if(onlineMode==="host")broadcast("voteStart",pl,info)}
- else if(m.type==="vote"){
-  const session=pl.session||(activeVote&&activeVote.session);
-  const from=pl.fromSlot!=null?pl.fromSlot:info.slot;
-  if(session&&from!=null)applyVote(session,from,pl.vote);
-  if(onlineMode==="host")broadcast("vote",Object.assign({},pl,{session,fromSlot:from}),info)}
+ else if(m.type==="bossInvasion"){
+  if(onlineMode==="guest")bossInvasionFromRemote(pl.tier)}
  else if(m.type==="luck"&&pl.mult){startLuck(pl.mult,true);
   if(onlineMode==="host")broadcast("luck",pl,info)}
  else if(m.type==="notice"&&pl.text){toast(pl.text);
@@ -2599,7 +2543,8 @@ function disconnectOnline(showSheet){
  connInfos.slice().forEach(info=>{try{info.conn.close()}catch(e){}});
  if(peer){try{peer.destroy()}catch(e){}peer=null}
  resetOnlineState();rebuildOtherBases();
- if(showSheet){onlineError="";onlineRetry="";openOnline()}}
+ if(showSheet){onlineError="";onlineRetry="";openOnline()}
+ updateOnlineChip()}
 function setupConn(conn,role){const info={conn,role,seq:0,pending:{},seen:{},slot:null,warned:false};
  connInfos.push(info);if(role==="guest")hostInfo=info;
  conn.on("open",()=>{logNet("接続OK！（"+role+"）");
@@ -2614,7 +2559,7 @@ function setupConn(conn,role){const info={conn,role,seq:0,pending:{},seen:{},slo
    const name=(humanStates[info.slot]&&humanStates[info.slot].name)||("プレイヤー"+(info.slot+1));
    delete humanStates[info.slot];delete remotePos[info.slot];
    rebuildPlot(plotForSlot(info.slot));
-   toast("🌐 "+name+"が退出。NPCが基地に入ったよ");
+   toast("🌐 "+name+"が退出したよ。基地は空きに戻った");
    broadcast("roster",{entries:rosterEntries()});
    broadcast("notice",{text:"🌐 "+name+"が退出したよ"});
    refreshOnlineIfOpen()}
@@ -2623,7 +2568,7 @@ function setupConn(conn,role){const info={conn,role,seq:0,pending:{},seen:{},slo
    if(peer){try{peer.destroy()}catch(e){}peer=null}
    resetOnlineState();rebuildOtherBases();
    if(wasBusy)setOnlineError("ホストとの接続が途中で切れたよ。コードを確認して再試行してね","join");
-   else{toast("オンライン接続が切れた…NPCの基地に戻るよ");refreshOnlineIfOpen()}}});
+   else{toast("オンライン接続が切れたよ");updateOnlineChip();refreshOnlineIfOpen()}}});
  conn.on("error",e=>{logNet("通信エラー "+(e&&e.type||e));
   if(role==="guest"&&onlineBusy)setOnlineError(peerErrorText(e&&e.type),"join")});
  if(conn.peerConnection)conn.peerConnection.addEventListener("iceconnectionstatechange",()=>{
@@ -2652,22 +2597,31 @@ function loadPeer(cb,errCb){
   const sc=document.createElement("script");sc.src=url;
   let done=false;
   const timer=setTimeout(()=>{if(done)return;done=true;
-   logNet("PeerJS読み込みタイムアウト: "+url.split("/")[2]);tryNext()},9000);
+   logNet("PeerJS読み込みタイムアウト: "+url.split("/")[2]);tryNext()},6000);
   sc.onload=()=>{if(done)return;done=true;clearTimeout(timer);
    logNet("PeerJS読み込みOK: "+url.split("/")[2]);tryNext()};
   sc.onerror=()=>{if(done)return;done=true;clearTimeout(timer);
    logNet("PeerJS読み込み失敗: "+url.split("/")[2]);tryNext()};
   document.head.appendChild(sc)};
  tryNext()}
+/* TURN中継が無いと、回線によってはNAT越えに失敗してつながらない。
+   PeerJS標準のTURNも含めて指定する（カスタムconfigは標準設定を上書きするため） */
 const PEER_OPTS={debug:1,config:{iceServers:[
  {urls:"stun:stun.l.google.com:19302"},
  {urls:"stun:stun1.l.google.com:19302"},
- {urls:"stun:stun.cloudflare.com:3478"}]}};
+ {urls:"stun:stun.cloudflare.com:3478"},
+ {urls:"turn:0.peerjs.com:3478",username:"peerjs",credential:"peerjsp"},
+ {urls:"turn:0.peerjs.com:3478?transport=tcp",username:"peerjs",credential:"peerjsp"}]}};
 function makeRoomCode(){const chars="ABCDEFGHJKMNPQRSTUVWXYZ23456789";
  return Array.from({length:4},()=>chars[ri(0,chars.length-1)]).join("")}
+function watchPeerLoading(retry){
+ setTimeout(()=>{if(onlineBusy&&onlineBusy.includes("読み込み中")){
+  disconnectOnline(false);
+  setOnlineError("オンライン部品の読み込みがタイムアウトしたよ。通信を確認して再試行してね",retry);
+  openOnline()}},20000)}
 function hostOnline(){
  if(onlineMode==="host"&&onlineCode&&!onlineBusy){openOnline();return}
- onlineError="";onlineRetry="";onlineBusy="オンライン部品を読み込み中…";openOnline();
+ onlineError="";onlineRetry="";onlineBusy="オンライン部品を読み込み中…";openOnline();watchPeerLoading("host");
  loadPeer(()=>startHost(),()=>{
   disconnectOnline(false);
   setOnlineError("オンライン部品が読み込めなかったよ。通信を確認して再試行してね","host");
@@ -2689,7 +2643,7 @@ function startHost(){
  peer.on("open",id=>{opened=true;hostAttempts=0;onlineBusy="";onlineError="";onlineRetry="";
   clearOnlineTimers();
   logNet("部屋作成OK コード "+onlineCode+"（最大6人） id="+id);
-  toast("🏠 部屋ができた！コードは "+onlineCode);openOnline()});
+  toast("🏠 部屋ができた！コードは "+onlineCode);updateOnlineChip();openOnline()});
  peer.on("connection",conn=>{
   if(connInfos.length>=5){conn.on("open",()=>{
     try{conn.send({seq:1,type:"full",payload:{},ver:VERSION})}catch(e){}
@@ -2698,6 +2652,7 @@ function startHost(){
   logNet("ゲストが接続してきた");setupConn(conn,"host")});
  peer.on("disconnected",()=>{logNet("Peerサーバーから切断。再接続を試みる");
   try{if(peer&&!peer.destroyed)peer.reconnect()}catch(e){}});
+ peer.on("close",()=>logNet("Peer接続が閉じた（ホスト）"));
  peer.on("error",e=>{const type=e&&e.type;logNet("Peerエラー "+type);
   if(type==="unavailable-id"&&hostAttempts<3){hostAttempts++;
    logNet("コード重複。新しいコードで作り直す（"+hostAttempts+"回目）");
@@ -2711,7 +2666,7 @@ function joinOnline(code){
  if(code.length!==4){onlineError="4文字コードを入れてね（英数字4文字）";onlineRetry="";
   openOnline();const inp=$("joinCode");if(inp)inp.focus();return}
  lastJoinCode=code;onlineError="";onlineRetry="";
- onlineBusy="オンライン部品を読み込み中…";openOnline();
+ onlineBusy="オンライン部品を読み込み中…";openOnline();watchPeerLoading("join");
  loadPeer(()=>startJoin(code),()=>{
   disconnectOnline(false);
   setOnlineError("オンライン部品が読み込めなかったよ。通信を確認して再試行してね","join");
@@ -2731,7 +2686,7 @@ function startJoin(code){
    disconnectOnline(false);
    setOnlineError("部屋 "+code+" につながらなかったよ。ホストが部屋を作ってコードが出ているか確認して、再試行してね","join");
    openOnline()}},16000);
- try{peer=new Peer(undefined,PEER_OPTS)}
+ try{peer=new Peer("buttercrisis-guest-"+makeRoomCode()+makeRoomCode()+ri(1000,9999),PEER_OPTS)}
  catch(e){disconnectOnline(false);
   setOnlineError("接続を開始できなかったよ。再試行してね","join");openOnline();return}
  peer.on("open",id=>{logNet("自分のID取得。ホストへ接続 "+code);
@@ -2741,6 +2696,7 @@ function startJoin(code){
    setOnlineError("ホストへ接続できなかったよ。再試行してね","join");openOnline()}});
  peer.on("disconnected",()=>{logNet("Peerサーバーから切断。再接続を試みる");
   try{if(peer&&!peer.destroyed)peer.reconnect()}catch(e){}});
+ peer.on("close",()=>logNet("Peer接続が閉じた（ゲスト）"));
  peer.on("error",e=>{const type=e&&e.type;logNet("Peerエラー "+type);
   if(onlineMode==="guest"&&onlineBusy){
    disconnectOnline(false);
@@ -2748,11 +2704,11 @@ function startJoin(code){
   else toast("🌐 "+peerErrorText(type))})}
 function openOnline(){audio();
  const roster=[0,1,2,3,4,5].map(slot=>{const part=participantForSlot(slot);
-  const tag=part.kind==="me"?"あなた":part.kind==="human"?"🌐 オンライン":"NPC（空き）";
+  const tag=part.kind==="me"?"あなた":part.kind==="human"?"🌐 オンライン":"空き";
   const sums=stateSums(part.placed||[]);
   const income=part.kind==="me"?incomePerSec():(part.income!=null?part.income:sums.income);
   const power=part.kind==="me"?totalPower():(part.power!=null?part.power:sums.power);
-  const css=part.css||NPC_DEFS[slot].css;
+  const css=part.css||"#b0bec5";
   return `<div class="card" style="margin:5px 0;padding:8px 10px;border-color:${css}"><span style="display:inline-block;width:14px;height:14px;border-radius:50%;background:${css};border:2px solid #0003;vertical-align:-2px"></span> <b>${escHtml(part.icon||"🌐")} ${escHtml(part.name)}</b>
    <span class="badge" style="background:${part.kind==="me"?"#ffe95c":part.kind==="human"?"#b2ebf2":"#e0e0e0"}">${tag}</span><br>
    <span class="small">⚔${fmt(power)}　${yen(income)}/秒　基地Lv${part.kind==="me"?S.baseLv:(part.baseLv||1)}</span></div>`}).join("");
@@ -2762,11 +2718,11 @@ function openOnline(){audio();
     ${onlineRetry==="join"?'<button class="act2" id="retryBtn" style="margin-top:8px">🔁 コード '+lastJoinCode+' にもう一度入る</button>':""}
     </div>`:"";
  openSheet("🌐 オンライン（最大6人）",`
- <p class="small">4文字コードで<b>最大6人</b>（ホスト＋ゲスト5人）接続。各自の基地・バター・稼ぎ・戦闘力が見せ合えて、ボス投票も6人で共有されるよ！<br>
- 空いている基地にはNPCが入って、オフラインでも6人で遊んでいる雰囲気だよ。</p>
+ <p class="small">4文字コードで<b>最大6人</b>（ホスト＋ゲスト5人）接続。各自の基地・バター・稼ぎ・戦闘力がそのまま見せ合えるよ！ボス襲来もみんな同時に来るよ👹<br>
+ 空いている基地は空きのまま。友達が入るとその基地に現れるよ。</p>
  ${profileEditorHtml("prof")}
  ${statusHtml}
- <p style="font-weight:900">${onlineMode==="offline"?"⚪ オフライン（NPC5人とプレイ中）"
+ <p style="font-weight:900">${onlineMode==="offline"?"⚪ オフライン（1人でプレイ中）"
   :onlineMode==="host"?(onlineBusy?"🟡 部屋を作成中…":"🟢 ホスト中！いま "+humanCount()+"/6人")
   :(onlineBusy?"🟡 参加手続き中…":"🟢 参加中！"+(myProfile().name?escHtml(myProfile().name)+"（プレイヤー"+(mySlot+1)+"）":"あなたはプレイヤー"+(mySlot+1))+"（いま "+humanCount()+"/6人）")}</p>
  <div class="card" style="text-align:center"><b>部屋を作る（ホスト）</b><br>
@@ -2795,14 +2751,21 @@ function openOnline(){audio();
  const rb=$("retryBtn");
  if(rb)rb.onclick=()=>{if(onlineRetry==="host")hostOnline();else joinOnline(lastJoinCode)};
  const cc=$("copyCodeBtn");
- if(cc)cc.onclick=async()=>{try{await navigator.clipboard.writeText(onlineCode);
-   toast("📋 コード "+onlineCode+" をコピーしたよ")}
-  catch(e){toast("コードは "+onlineCode+" だよ（長押しでコピーしてね）")}};
+ if(cc)cc.onclick=async()=>{
+  let ok=false;
+  try{await navigator.clipboard.writeText(onlineCode);ok=true}catch(e){}
+  if(!ok){try{const ta=document.createElement("textarea");
+    ta.value=onlineCode;ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    ok=document.execCommand("copy");ta.remove()}catch(e){}}
+  toast(ok?"📋 コード "+onlineCode+" をコピーしたよ"
+   :"コードは "+onlineCode+" だよ（長押しでコピーしてね）")};
  $("resendBtn").onclick=()=>{sendState();
   connInfos.forEach(info=>Object.values(info.pending).forEach(m=>{
    try{info.conn.send(m)}catch(e){}}));
   toast("再送したよ📤");logNet("手動再送")};
- const d=$("discBtn");if(d)d.onclick=()=>disconnectOnline(true)}
+ const d=$("discBtn");if(d)d.onclick=()=>disconnectOnline(true);
+ updateOnlineChip()}
 /* ===== 音・セーブ設定 ===== */
 function openSound(){if(!started)return;audio();
  openSheet("🔊 音の設定",`<p class="small">パキパキ音は属性${ATTRS.length}種×レアリティ${CATS.length}種で音色が変わるよ🎧<br>
@@ -2825,7 +2788,7 @@ function openSound(){if(!started)return;audio();
  document.querySelectorAll("[data-snd]").forEach(b=>b.onclick=()=>pakiSound(makeInd(ri(0,SPECIES.length-1),+b.dataset.snd,1.3),1.1,55))}
 bindTap($("soundBtn"),openSound);
 function openSave(){audio();
- openSheet("💾 セーブ",`<p class="small">自動セーブもしてるよ（バックアップ付き）。スロット${slot+1}でプレイ中。バージョン 8</p>
+ openSheet("💾 セーブ",`<p class="small">自動セーブもしてるよ（バックアップ付き）。スロット${slot+1}でプレイ中。バージョン 9</p>
  ${[0,1,2].map(i=>`<div class="card"><b>スロット${i+1}</b>${i===slot?"（プレイ中）":""}<br><span class="small">${slotSummary(i)}</span></div>`).join("")}
  <div class="row"><button class="act" id="saveNow">💾 今すぐセーブ</button>
  <button class="act2" id="toTitle">タイトルに戻る</button></div>`);
@@ -2849,8 +2812,9 @@ function startGameInner(){audio();const loaded=loadSlot(slot);S=loaded||freshSta
  started=true;startBgm();playerPos={x:PLAYER_START.x,z:PLAYER_START.z};camAz=0;camPitch=.05;eyeGround=0;$("start").style.display="none";document.body.classList.remove("notstarted");
  $("soundBtn").textContent=S.muted?"🔇":"🔊";
  if(!S.owned.length){const first=makeInd(0,0,1.1);addOwned(first);
-  setTimeout(()=>banner("🧈 最初のバター！\n歩いてレーンやガチャへ行ってみて",2800),500)}
- rebuildBase();rebuildOtherBases();refreshOwnSign();refreshOwnAvatarColor();
+  setTimeout(()=>banner("🧈 最初のバター！\n下のボタンでガチャを引いてみて",2800),500)}
+ bossNextIn=150;bossWarned=false;bossPending=false;ensureBossTeam();
+ rebuildBase();rebuildOtherBases();refreshOwnSign();refreshOwnAvatarColor();updateBossChip();
  updateHud();fanfare(false);confetti(45);
  setTimeout(()=>{$("hint").style.display="none"},8000);
  const awaySec=(Date.now()-(S.lastTime||Date.now()))/1000;
